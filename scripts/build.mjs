@@ -31,6 +31,7 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import { loadAppFiles, shortcutTables } from './shortcuts.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const strict = process.argv.includes('--strict');
@@ -90,7 +91,7 @@ const T = {
     ogImageAlt: 'Rawtonic: The photograph comes first. A free, open-source RAW developer for macOS and Linux, beside a screenshot of Develop.',
     more: (n) => `and ${n} more`,
     docs: 'Docs', docsNav: 'Documentation', docsHome: 'All topics', shotTodo: 'Screenshot to come',
-    docSections: { library: 'Import & Library', basics: 'Develop basics', local: 'Local adjustments', ai: 'AI tools', export: 'Export & sharing' },
+    docSections: { library: 'Import & Library', basics: 'Develop basics', local: 'Local adjustments', ai: 'AI tools', export: 'Export & sharing', reference: 'Reference' },
     docsSoon: 'Pages for this part are being written.',
   },
   de: {
@@ -106,7 +107,7 @@ const T = {
     ogImageAlt: 'Rawtonic: „The photograph comes first.“ Ein kostenloser Open-Source-RAW-Entwickler für macOS und Linux, neben einem Screenshot von Entwickeln.',
     more: (n) => `und ${n} weitere`,
     docs: 'Anleitung', docsNav: 'Anleitung', docsHome: 'Alle Themen', shotTodo: 'Screenshot folgt',
-    docSections: { library: 'Import & Bibliothek', basics: 'Grundlagen der Entwicklung', local: 'Lokale Anpassungen', ai: 'KI-Werkzeuge', export: 'Export & Weitergabe' },
+    docSections: { library: 'Import & Bibliothek', basics: 'Grundlagen der Entwicklung', local: 'Lokale Anpassungen', ai: 'KI-Werkzeuge', export: 'Export & Weitergabe', reference: 'Nachschlagen' },
     docsSoon: 'Die Seiten zu diesem Teil entstehen gerade.',
   },
 };
@@ -173,7 +174,15 @@ function releaseHistory(md, current, lang) {
   return `<ol class="releases"${lang === 'en' ? '' : ' lang="en"'}>${items.join('\n')}</ol>`;
 }
 const changelog = await loadChangelog();
-const ctx = Object.fromEntries(LANGS.map((lang) => [lang, { ...ctxFor(lang), history: { list: releaseHistory(changelog, release.version, lang) } }]));
+// {{shortcuts}}: the app's keymap at this release (scripts/shortcuts.mjs), read
+// only when a page uses it.
+const usesShortcuts = ['pages', 'pages/docs', ...LANGS.filter((l) => l !== 'en').flatMap((l) => [`pages/${l}`, `pages/${l}/docs`])]
+  .some((d) => fs.existsSync(path.join(root, d)) && fs.readdirSync(path.join(root, d)).some((f) => f.endsWith('.html') && fs.readFileSync(path.join(root, d, f), 'utf8').includes('{{shortcuts}}')));
+const appFiles = usesShortcuts ? await loadAppFiles(release.tag) : null;
+const ctx = Object.fromEntries(LANGS.map((lang) => [lang, {
+  ...ctxFor(lang), history: { list: releaseHistory(changelog, release.version, lang) },
+  shortcuts: appFiles ? shortcutTables(appFiles, lang) : '',
+}]));
 
 // What's new (release.json whatsNew): problems are collected and refused by
 // --strict; a missing text renders as TBD so a plain build shows the gap.
@@ -336,11 +345,23 @@ const docsIndex = (lang) => DOC_SECTIONS.map((s) => {
     : `<p class="muted">${esc(T[lang].docsSoon)}</p>`;
   return `<section class="docs-group"><h2 id="${s}">${esc(T[lang].docSections[s])}</h2>${body}</section>`;
 }).join('\n');
-// {{shot "id" "what it shows"}}: a marked place for a screenshot of a demo scene
-// (made per release by the app's QA harness; see README). Listed by the build.
+// {{shot "id" "what it shows"}}: the place of a screenshot of a demo scene, made
+// per release by the app (scripts/docs-shots/ there; see README). With
+// site/assets/shot-<id>.jpg (German pages: shot-<id>-de.jpg first) it becomes that
+// picture, with "what it shows" as its alt text; else the build lists it as empty.
 const shots = [];
+const shotsInEnglish = [];
 const showShots = process.argv.includes('--show-shots');
+const SHOT_SIZES = '(min-width: 1100px) 720px, 94vw';
+const shotImage = (id, lang) => [...(lang === 'en' ? [] : [`shot-${id}-${lang}`]), `shot-${id}`]
+  .find((name) => fs.existsSync(path.join(root, 'site/assets', `${name}.jpg`)));
 const shot = (id, what, lang, where) => {
+  const image = shotImage(id, lang);
+  if (image) {
+    if (lang !== 'en' && image === `shot-${id}`) shotsInEnglish.push(`${where}: ${id}`);
+    const alt = what.charAt(0).toUpperCase() + what.slice(1);
+    return `<figure class="shot crop" data-shot="${id}">{{picture ${image} "${alt}" "${SHOT_SIZES}"}}</figure>`;
+  }
   shots.push(`${where}: ${id}`);
   // Hidden in the built site (user decision 2026-11-26: pages may go live without
   // screenshots); `--show-shots` renders the dashed boxes for a local preview.
@@ -436,4 +457,5 @@ if (left.length) {
   if (strict) { console.error('build: refused (--strict): fill release.json and the marked legal fields first'); process.exit(1); }
 }
 if (shots.length) console.log(`build: ${shots.length} screenshot place(s) still empty:\n  ${shots.join('\n  ')}`);
+if (shotsInEnglish.length) console.log(`build: ${shotsInEnglish.length} screenshot place(s) show the English interface (no shot-<id>-<lang>.jpg):\n  ${shotsInEnglish.join('\n  ')}`);
 console.log(`build: ${pages.length} pages (${LANGS.join(', ')}), version ${release.version}${left.length || stale.length ? ' (with problems)' : ''}`);
