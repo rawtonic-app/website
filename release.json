@@ -84,7 +84,7 @@
   "whatsNew": {
     "version": "0.1.0-alpha.23",
     "en": {
-      "summary": "A metadata browser for the Library, range selection in the Develop filmstrip, quicker keywording, more faithful colour for new RAW edits, and Clarity, Dehaze, Blacks and Whites without bands or lines beside bright edges.",
+      "summary": "A metadata browser for the Library, range selection in the Develop filmstrip, quicker keywording, more faithful colour for new RAW edits, and far fainter bands and lines from Clarity, Dehaze, Blacks and Whites beside bright edges.",
       "items": [
         {
           "title": "Find and pick photos faster.",
@@ -92,7 +92,7 @@
         },
         {
           "title": "Cleaner tones beside bright edges.",
-          "text": "Clarity and Dehaze no longer draw dark bands beside bright skies and windows or bright bands along lit posts and street lamps. Raised Blacks leave no dark line beside clipped highlights, lowered Whites a much fainter outline, and lowered Highlights a much weaker rim inside bright lettering."
+          "text": "In new edits, Clarity and Dehaze draw far fainter dark bands beside bright skies and windows and bright bands along lit posts and street lamps. Raised Blacks leave no dark line beside clipped highlights, lowered Whites a much fainter outline, and lowered Highlights a much weaker rim inside bright lettering."
         },
         {
           "title": "Truer colour.",
@@ -102,7 +102,7 @@
       "note": "To update, click Install update in the update notice or replace the app as usual. Your libraries, sessions and saved edits stay as they are and keep their look, apart from a few cameras whose files were read wrongly before (listed in the release notes)."
     },
     "de": {
-      "summary": "Ein Metadaten-Browser für die Bibliothek, Bereichsauswahl im Filmstreifen der Entwicklung, schnellere Stichwörter, treuere Farben für neue RAW-Bearbeitungen und Klarheit, Dunst entfernen, Schwarz und Weiß ohne Bänder oder Linien neben hellen Kanten.",
+      "summary": "Ein Metadaten-Browser für die Bibliothek, Bereichsauswahl im Filmstreifen der Entwicklung, schnellere Stichwörter, treuere Farben für neue RAW-Bearbeitungen und viel schwächere Bänder und Linien von Klarheit, Dunst entfernen, Schwarz und Weiß neben hellen Kanten.",
       "items": [
         {
           "title": "Fotos schneller finden und auswählen.",
@@ -110,7 +110,7 @@
         },
         {
           "title": "Sauberere Töne neben hellen Kanten.",
-          "text": "Klarheit und Dunst entfernen zeichnen keine dunklen Bänder mehr neben hellem Himmel und Fenstern und keine hellen Bänder entlang beleuchteter Masten und Straßenlaternen. Angehobenes Schwarz hinterlässt keine dunkle Linie neben ausgefressenen Lichtern, abgesenktes Weiß nur noch einen viel schwächeren Rand, und abgesenkte Lichter einen viel schwächeren Saum in heller Schrift."
+          "text": "In neuen Bearbeitungen zeichnen Klarheit und Dunst entfernen viel schwächere dunkle Bänder neben hellem Himmel und Fenstern und helle Bänder entlang beleuchteter Masten und Straßenlaternen. Angehobenes Schwarz hinterlässt keine dunkle Linie neben ausgefressenen Lichtern, abgesenktes Weiß nur noch einen viel schwächeren Rand, und abgesenkte Lichter einen viel schwächeren Saum in heller Schrift."
         },
         {
           "title": "Treuere Farben.",
