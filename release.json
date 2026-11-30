@@ -82,42 +82,42 @@
     }
   ],
   "whatsNew": {
-    "version": "0.1.0-alpha.22",
+    "version": "0.1.0-alpha.23",
     "en": {
-      "summary": "A calmer interface, preset thumbnails of your photo, Export with Previous, Z to zoom, and AI masks on very large photos that no longer run out of memory on 16 GB computers.",
+      "summary": "A metadata browser for the Library, range selection in the Develop filmstrip, quicker keywording, more faithful colour for new RAW edits, and Clarity, Dehaze, Blacks and Whites without bands or lines beside bright edges.",
       "items": [
         {
-          "title": "Calmer, and the photo first.",
-          "text": "The panels use neutral greys and sit a step darker than the photo, one accent colour marks what is selected or on, sliders are plainer and menus show text without icons. Styles & presets can show each preset as a small thumbnail of the photo you have open, and holding a slider’s name shows the photo at that slider’s default until you let go."
+          "title": "Find and pick photos faster.",
+          "text": "The Library’s filter bar has a Metadata browser with columns for capture date, camera, lens and one of your choice, each value with its photo count, and its clicks answer quickly on large catalogs. In Develop, Shift-click or Shift with the arrow keys extends the filmstrip selection, and ⌘K (Ctrl+K) jumps to the keyword field; Import Photos can add keywords as it imports."
         },
         {
-          "title": "Faster at the routine work.",
-          "text": "Export with Previous (⌥⇧⌘E, Ctrl+Alt+Shift+E) exports the selected photos with your last export’s settings, without the dialog. Z switches between Fit and your last zoom level, and the zoom menu now goes from 25 to 1600 %."
+          "title": "Cleaner tones beside bright edges.",
+          "text": "Clarity and Dehaze no longer draw dark bands beside bright skies and windows or bright bands along lit posts and street lamps. Raised Blacks leave no dark line beside clipped highlights, lowered Whites a much fainter outline, and lowered Highlights a much weaker rim inside bright lettering."
         },
         {
-          "title": "Steadier.",
-          "text": "Subject and Sky masks on very large photos (around 50 MP) no longer run out of memory on computers with 16 GB; when memory is short they wait and compute as soon as there is room. JPEG and TIFF files saved with a RAW extension now open instead of failing silently."
+          "title": "Truer colour.",
+          "text": "New RAW edits get more faithful colour, and bright oranges no longer turn salmon pink as they brighten. Lifted shadows of very high-ISO photos show fewer coloured blotches, and a sun no longer turns into a magenta disc on cameras whose green clips early. Windows now says Explorer and Linux File Manager where macOS says Finder."
         }
       ],
-      "note": "To update, click Install update in the update notice or replace the app as usual. Your libraries, sessions and saved edits stay as they are and keep their look."
+      "note": "To update, click Install update in the update notice or replace the app as usual. Your libraries, sessions and saved edits stay as they are and keep their look, apart from a few cameras whose files were read wrongly before (listed in the release notes)."
     },
     "de": {
-      "summary": "Eine ruhigere Oberfläche, Vorgaben als Miniaturen deines Fotos, Mit vorherigen Einstellungen exportieren, Z zum Zoomen und KI-Masken auf sehr großen Fotos, denen auf 16-GB-Computern nicht mehr der Speicher ausgeht.",
+      "summary": "Ein Metadaten-Browser für die Bibliothek, Bereichsauswahl im Filmstreifen der Entwicklung, schnellere Stichwörter, treuere Farben für neue RAW-Bearbeitungen und Klarheit, Dunst entfernen, Schwarz und Weiß ohne Bänder oder Linien neben hellen Kanten.",
       "items": [
         {
-          "title": "Ruhiger, und das Foto zuerst.",
-          "text": "Die Bedienfelder nutzen neutrale Grautöne und sind eine Stufe dunkler als das Foto, eine einzige Akzentfarbe zeigt, was ausgewählt oder eingeschaltet ist, Regler sind schlichter und Menüs zeigen Text ohne Symbole. Stile & Vorgaben kann jede Vorgabe als kleine Miniatur des geöffneten Fotos zeigen, und wenn du den Namen eines Reglers gedrückt hältst, zeigt das Foto diesen Regler auf seinem Standardwert, bis du loslässt."
+          "title": "Fotos schneller finden und auswählen.",
+          "text": "Die Filterleiste der Bibliothek hat einen Metadaten-Browser mit Spalten für Aufnahmedatum, Kamera, Objektiv und eine Spalte deiner Wahl, jeder Wert mit seiner Fotoanzahl, und seine Klicks antworten auch bei großen Katalogen schnell. In der Entwicklung erweitert Umschalt-Klick oder Umschalt mit den Pfeiltasten die Auswahl im Filmstreifen, und ⌘K (Strg+K) springt ins Stichwortfeld; Fotos importieren kann beim Import Stichwörter vergeben."
         },
         {
-          "title": "Schneller bei der Routine.",
-          "text": "Mit vorherigen Einstellungen exportieren (⌥⇧⌘E, Strg+Alt+Umschalt+E) exportiert die ausgewählten Fotos mit den Einstellungen deines letzten Exports, ohne Dialog. Z wechselt zwischen Einpassen und deiner letzten Zoomstufe, und das Zoom-Menü reicht jetzt von 25 bis 1600 %."
+          "title": "Sauberere Töne neben hellen Kanten.",
+          "text": "Klarheit und Dunst entfernen zeichnen keine dunklen Bänder mehr neben hellem Himmel und Fenstern und keine hellen Bänder entlang beleuchteter Masten und Straßenlaternen. Angehobenes Schwarz hinterlässt keine dunkle Linie neben ausgefressenen Lichtern, abgesenktes Weiß nur noch einen viel schwächeren Rand, und abgesenkte Lichter einen viel schwächeren Saum in heller Schrift."
         },
         {
-          "title": "Stabiler.",
-          "text": "Masken für Motiv und Himmel auf sehr großen Fotos (um 50 MP) bringen Computer mit 16 GB nicht mehr an die Speichergrenze; ist der Speicher knapp, warten sie und rechnen, sobald Platz ist. JPEG- und TIFF-Dateien mit einer RAW-Endung öffnen sich jetzt, statt still zu scheitern."
+          "title": "Treuere Farben.",
+          "text": "Neue RAW-Bearbeitungen bekommen treuere Farben, und helles Orange wird beim Aufhellen nicht mehr lachsrosa. Aufgehellte Schatten sehr hoher ISO-Werte zeigen weniger farbige Flecken, und eine Sonne wird auf Kameras, deren Grün früh ausbrennt, nicht mehr zur magentafarbenen Scheibe. Windows sagt jetzt Explorer und Linux Dateiverwaltung, wo macOS Finder sagt."
         }
       ],
-      "note": "Zum Aktualisieren klickst du im Update-Hinweis auf „Update installieren“ oder ersetzt die App wie gewohnt. Bibliotheken, Sitzungen und gespeicherte Bearbeitungen bleiben erhalten und sehen aus wie bisher."
+      "note": "Zum Aktualisieren klickst du im Update-Hinweis auf „Update installieren“ oder ersetzt die App wie gewohnt. Bibliotheken, Sitzungen und gespeicherte Bearbeitungen bleiben erhalten und sehen aus wie bisher, bis auf wenige Kameras, deren Dateien vorher falsch gelesen wurden (in den Release-Hinweisen aufgeführt)."
     }
   }
 }
