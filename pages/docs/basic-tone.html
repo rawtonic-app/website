@@ -32,13 +32,13 @@
         <dt id="contrast">Contrast</dt>
         <dd>Spreads the midtones apart (more punch) or brings them together (softer, flatter). It works mostly on the middle of the tonal range and leaves the very ends to Whites and Blacks.</dd>
         <dt id="highlights">Highlights</dt>
-        <dd>Darkens (or brightens) only the bright tones: a sky, clouds, a lit wall, a white dress. Lowered, it keeps the texture inside those bright areas, so clouds stay clouds instead of turning into a flat grey sheet.</dd>
+        <dd>Darkens (or brightens) only the bright tones: a sky, clouds, a lit wall, a white dress. Lowered, it keeps the texture inside those bright areas, so clouds stay clouds instead of turning into a flat grey sheet. Bright letters and signs on a dark ground keep their edges without a dark rim inside them.</dd>
         <dt id="shadows">Shadows</dt>
         <dd>Lifts (or deepens) only the dark tones, to show what is in a backlit face or a forest floor. Raised, the deepest tones keep a little of their contrast against what is lifted around them, so detail in the shadows does not go flat, and light areas between thin dark lines (text, branches against the sky) stay as they were instead of turning grey.</dd>
         <dt id="whites">Whites</dt>
         <dd>Sets where the brightest tones end. Raise it until the brightest part of the photo is just short of pure white for a clean, bright picture; lower it to keep a bright scene from clipping. Lowered strongly, it darkens the bright side of strong edges (a roofline against the sky) about as much as the open sky, so no light rim appears along them.</dd>
         <dt id="blacks">Blacks</dt>
-        <dd>Sets where the darkest tones end: lower it for a deep, solid black, raise it for a softer, faded look.</dd>
+        <dd>Sets where the darkest tones end: lower it for a deep, solid black, raise it for a softer, faded look. Raised, it leaves no dark line beside clipped highlights.</dd>
       </dl>
       <p>To see what clips, switch on the clipping warnings on the histogram: clipped highlights show red in the photo, clipped shadows blue.</p>
 
@@ -48,7 +48,7 @@
         <li><strong>Keys:</strong> with a slider focused or under the pointer, Up and Down move Exposure by 0.10 EV, with Shift by 0.33 EV (a third of a stop), with Alt/Option by 0.01. The other sliders move by 5, with Shift by 20, with Alt/Option by 1. In the number field the steps are 1 and, with Shift, 10.</li>
         <li><strong>Reset:</strong> double-click a slider to reset it; Alt/Option-click the group’s name to reset the whole group in one undo step.</li>
       </ul>
-      <p class="when"><strong>If you come from Lightroom or Capture One:</strong> the slider names and ranges are the ones you know, and so is the feel. Capture One’s Shadow scale is different; when you import a Capture One edit, Rawtonic takes the Shadows value whose lift is closest to it (its +10 is about Rawtonic’s +26, +20 about +48, +40 about +75).</p>
+      <p class="when"><strong>If you come from Lightroom or Capture One:</strong> the slider names and ranges are the ones you know, and so is the feel. Capture One’s Shadow scale is different; when you import a Capture One edit, Rawtonic takes the Shadows value whose lift is closest to it (its +10 is about Rawtonic’s +26, +20 about +48, +40 about +75; a lowered Shadow from −10 to −40 comes over at the same value). Lightroom’s Dehaze, Shadows and Whites are translated the same way, by their measured effect (for example its Whites +50 becomes Rawtonic’s +100).</p>
 
       <h2 id="saved">Saved edits keep their look</h2>
       <p>When a slider gets better, the improvement applies to new edits. A photo you edited earlier keeps exactly the look it had, in Develop and in every export, so an update never changes finished work behind your back. The release notes list each such change under “Changes to existing edits”.</p>

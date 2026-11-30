@@ -32,13 +32,13 @@
         <dt id="contrast">Kontrast</dt>
         <dd>Zieht die Mitteltöne auseinander (mehr Biss) oder rückt sie zusammen (weicher, flacher). Er wirkt vor allem in der Mitte des Tonwertumfangs; die Enden überlässt er Weiß und Schwarz.</dd>
         <dt id="highlights">Lichter</dt>
-        <dd>Dunkelt (oder hellt) nur die hellen Töne: Himmel, Wolken, eine angestrahlte Wand, ein weißes Kleid. Heruntergezogen behält er die Zeichnung in diesen hellen Flächen, sodass Wolken Wolken bleiben und nicht zu einer flachen grauen Fläche werden.</dd>
+        <dd>Dunkelt (oder hellt) nur die hellen Töne: Himmel, Wolken, eine angestrahlte Wand, ein weißes Kleid. Heruntergezogen behält er die Zeichnung in diesen hellen Flächen, sodass Wolken Wolken bleiben und nicht zu einer flachen grauen Fläche werden. Helle Schrift und Schilder auf dunklem Grund behalten ihre Kanten ohne dunklen Saum darin.</dd>
         <dt id="shadows">Tiefen</dt>
         <dd>Hellt nur die dunklen Töne auf (oder vertieft sie), um zu zeigen, was in einem Gesicht im Gegenlicht oder auf dem Waldboden steckt. Hochgezogen behalten die tiefsten Töne etwas von ihrem Kontrast zur aufgehellten Umgebung, damit die Schatten nicht flach wirken, und helle Flächen zwischen dünnen dunklen Linien (Schrift, Äste vor dem Himmel) bleiben, wie sie sind, statt grau zu werden.</dd>
         <dt id="whites">Weiß</dt>
         <dd>Legt fest, wo die hellsten Töne enden. Zieh ihn hoch, bis die hellste Stelle knapp vor reinem Weiß liegt, für ein klares, helles Bild; zieh ihn herunter, damit eine helle Szene nicht ausfrisst. Stark heruntergezogen dunkelt er auch die helle Seite starker Kanten (eine Dachkante vor dem Himmel) etwa so ab wie den freien Himmel, sodass dort kein heller Saum entsteht.</dd>
         <dt id="blacks">Schwarz</dt>
-        <dd>Legt fest, wo die dunkelsten Töne enden: herunter für ein tiefes, sattes Schwarz, hinauf für einen weicheren, verblassten Look.</dd>
+        <dd>Legt fest, wo die dunkelsten Töne enden: herunter für ein tiefes, sattes Schwarz, hinauf für einen weicheren, verblassten Look. Hochgezogen hinterlässt er keine dunkle Linie neben ausgefressenen Lichtern.</dd>
       </dl>
       <p>Was ausfrisst oder absäuft, zeigen dir die Clipping-Warnungen am Histogramm: ausgefressene Lichter erscheinen im Foto rot, abgesoffene Tiefen blau.</p>
 
@@ -48,7 +48,7 @@
         <li><strong>Tasten:</strong> Liegt der Fokus oder der Mauszeiger auf einem Regler, bewegen Pfeil hoch und runter die Belichtung um 0,10 EV, mit Umschalt um 0,33 EV (eine Drittelblende), mit Alt/Option um 0,01. Die anderen Regler bewegen sich um 5, mit Umschalt um 20, mit Alt/Option um 1. Im Zahlenfeld sind die Schritte 1 und mit Umschalt 10.</li>
         <li><strong>Zurücksetzen:</strong> Doppelklick auf einen Regler setzt ihn zurück; Alt/Option-Klick auf den Namen der Gruppe setzt die ganze Gruppe in einem Rückgängig-Schritt zurück.</li>
       </ul>
-      <p class="when"><strong>Wenn du von Lightroom oder Capture One kommst:</strong> Die Namen und Bereiche der Regler kennst du, und auch das Gefühl dafür. Capture One skaliert seinen Tiefen-Regler anders; beim Import einer Capture-One-Bearbeitung nimmt Rawtonic den Tiefen-Wert, dessen Aufhellung am nächsten liegt (dort +10 ist hier etwa +26, +20 etwa +48, +40 etwa +75).</p>
+      <p class="when"><strong>Wenn du von Lightroom oder Capture One kommst:</strong> Die Namen und Bereiche der Regler kennst du, und auch das Gefühl dafür. Capture One skaliert seinen Tiefen-Regler anders; beim Import einer Capture-One-Bearbeitung nimmt Rawtonic den Tiefen-Wert, dessen Aufhellung am nächsten liegt (dort +10 ist hier etwa +26, +20 etwa +48, +40 etwa +75; abgesenkte Tiefen von −10 bis −40 kommen mit demselben Wert herüber). Dunst entfernen, Tiefen und Weiß aus Lightroom werden ebenso nach ihrer gemessenen Wirkung übersetzt (dort Weiß +50 wird hier zum Beispiel +100).</p>
 
       <h2 id="saved">Gespeicherte Bearbeitungen behalten ihren Look</h2>
       <p>Wird ein Regler besser, gilt das für neue Bearbeitungen. Ein Foto, das du früher bearbeitet hast, behält genau seinen Look, in Entwickeln und in jedem Export; ein Update verändert also nie heimlich fertige Arbeit. Die Release Notes nennen jede solche Änderung unter „Änderungen an bestehenden Bearbeitungen“.</p>
