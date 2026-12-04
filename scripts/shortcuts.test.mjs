@@ -13,9 +13,18 @@ const ts = fs.readFileSync(path.join(app, 'src/utils/keyboardUtils.ts'), 'utf8')
 test('the keymap is read whole: sections, defaults, aliases, comments inside entries', () => {
   const { sections, defs } = parseKeymap(ts);
   assert.deepEqual(sections.map((s) => s.id), ['library', 'view']);
-  assert.equal(defs.length, 6);
+  assert.equal(defs.length, 8);
   assert.deepEqual(defs.find((d) => d.action === 'flag_reject').combos, [['KeyX'], ['shift', 'KeyX']]);
   assert.deepEqual(defs.find((d) => d.action === 'copy_files').combos, []);
+});
+
+test('generated entries (the Slider Keys) are read from their template', () => {
+  const { defs } = parseKeymap(ts);
+  assert.deepEqual(defs.find((d) => d.action === 'slider_exposure'),
+    { action: 'slider_exposure', description: 'appMenu.items.slider_exposure', section: 'view', combos: [['KeyQ']] });
+  assert.deepEqual(defs.find((d) => d.action === 'slider_tint').combos, []);
+  assert.throws(() => parseKeymap(ts.replace("defaultCombo: code ? [code] : [],", "defaultCombo: pick(code),")), /cannot read the generated keymap field/);
+  assert.throws(() => parseKeymap(ts.replace("['tint', null, ", "['tint', KEY_T, ")), /generated keymap value/);
 });
 
 test('an entry the parser cannot read stops the build', () => {
