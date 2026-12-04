@@ -37,6 +37,17 @@
       <h2 id="sliders">Regler</h2>
       <p>Zieh einen Regler oder seinen Namen, um ihn zu ändern; ein Doppelklick auf einen von beiden setzt ihn zurück; ein Klick auf die Zahl lässt dich einen Wert tippen. Ein kleiner Strich unter jedem Regler markiert seinen Standard. <strong>Halte den Namen eines Reglers gedrückt</strong>, eine Viertelsekunde lang, um das Foto mit genau diesem Regler auf seinem Standard zu sehen; lass los, und deine Einstellung ist genau wieder da. Es ändert sich nichts und kein Protokollschritt entsteht, also ein schnelles „Was macht dieser Regler hier?“.</p>
 
+      <h2 id="slider-keys">Regler-Tasten</h2>
+      <p>Ändere die wichtigsten Regler, ohne sie zu suchen: <strong>Halte einen Buchstaben gedrückt</strong>, dann hebt <kbd>↑</kbd> oder <kbd>→</kbd> den Wert und <kbd>↓</kbd> oder <kbd>←</kbd> senkt ihn; ebenso kannst du irgendwo im Fenster am Mausrad drehen oder über das Foto ziehen. Die Leertaste setzt den gehaltenen Regler zurück. Umschalt macht größere Schritte, Alt/Option feinere.</p>
+      <dl>
+        <dt id="slider-keys-letters">Die Buchstaben</dt>
+        <dd><kbd>Q</kbd> Belichtung, <kbd>W</kbd> Kontrast, <kbd>E</kbd> Helligkeit, <kbd>R</kbd> Sättigung, <kbd>A</kbd> Lichter, <kbd>S</kbd> Tiefen, <kbd>D</kbd> Weiß, <kbd>F</kbd> Schwarz, <kbd>Z</kbd> Klarheit, <kbd>T</kbd> Temperatur. Der Tooltip jedes Reglers nennt seinen Buchstaben.</dd>
+      </dl>
+      <p>Ein kurzes Antippen des Buchstabens tut weiter, was es immer getan hat (ein Werkzeug, eine Ansicht); erst das Halten wählt den Regler. Solange du ihn hältst, leuchtet die Zeile des Reglers auf und zeigt den Wert. Ein ganzes Halten ist ein Protokollschritt. Im Reiter Ebenen bewegt die gehaltene Taste den Regler der gewählten Ebene. Tönung, Dynamik, Struktur und Dunst entfernen haben zunächst keinen Buchstaben: Gib ihnen einen oder ändere die anderen unter Einstellungen → Steuerung bei <strong>Regler-Tasten</strong>.</p>
+
+      <h2 id="tone-curve">Gradationskurve</h2>
+      <p>Ein Klick auf die Kurve setzt einen Punkt, Ziehen formt die Kurve. Mit Umschalt gezogen bewegt sich ein Punkt nur gerade nach oben und unten, mit Wahltaste/Alt gezogen in feinen Schritten, und ein Klick mit Wahltaste/Alt setzt einen Punkt genau auf die Kurve, damit die Linie unter dem Klick nicht springt. Ein Rechtsklick auf die Kurve bietet <strong>Kanal zurücksetzen</strong>, <strong>Alle Kanäle zurücksetzen</strong>, <strong>Kurve kopieren</strong> und <strong>Kurve einfügen</strong>: Eine kopierte Kurve kommt in den gezeigten Kanal, hier oder in einem anderen Foto.</p>
+
       <h2 id="before-after">Vorher und Nachher</h2>
       <ul>
         <li><strong>Halte <kbd>\</kbd> gedrückt</strong>, um das ganze Foto so zu sehen, wie es vor deinen Bearbeitungen war; lass los, um zurückzukehren. ⌘\ (Strg+\) behält das Vorher, bis du die Taste wieder drückst.</li>
@@ -45,9 +56,19 @@
         <li><kbd>J</kbd> zeigt die Clipping-Warnungen: wo Lichter oder Schatten ihre Zeichnung verlieren.</li>
       </ul>
 
+      <h2 id="scopes">Histogramm, Messinstrumente und Messpunkte</h2>
+      <dl>
+        <dt id="sample-points">Messpunkte</dt>
+        <dd>Bei eingeblendeten Messinstrumenten setzt <strong>Setzen</strong> (unter den Messinstrumenten) bis zu 20 nummerierte Punkte ins Foto: Klicken setzt einen, Ziehen verschiebt ihn, Alt-Klick oder Entf entfernt ihn, Esc beendet das Setzen; <strong>Alle entfernen</strong> nimmt alle weg. Die Liste zeigt die Farbe jedes Punkts in RGB, L*a*b* oder HSL und seine Helligkeit und folgt jeder Bearbeitung sofort. Die Punkte erscheinen auch als Nummern im Vektorskop und im Histogramm. Sie gehören zu deiner Ansicht des Fotos, nicht zur Bearbeitung, und kommen daher nie in einen Export.</dd>
+        <dt id="scopes-layer">Eine Ebene</dt>
+        <dd>Solange eine Ebene gewählt ist, beschreiben Histogramm und Messinstrumente nur den Teil des Fotos, den diese Ebene betrifft, und die Clipping-Dreiecke leuchten nur für Clipping darin. Ihr Name steht über dem Histogramm: Ein Klick heftet sie an, damit die Messinstrumente bei dieser Ebene bleiben, während du in anderen Werkzeugen arbeitest; <strong>Ganzes Foto</strong> kehrt zum ganzen Bild zurück.</dd>
+        <dt id="scopes-reference">Ein Referenzfoto im Vektorskop</dt>
+        <dd>Um Farben an ein anderes Foto anzugleichen, hefte es als Vektorskop-Referenz an (im Kontextmenü des Fotos in Bibliothek oder Entwickeln, oder mit <strong>Dieses Foto</strong> unter dem Vektorskop). Das Vektorskop zeigt dann das geöffnete Foto in Azurblau, die Referenz in Orange und, wo sie sich decken, Weiß. Setze einen Referenzpunkt (×) ins Referenzfoto: Mit einem Messpunkt in deinem Foto zeigt die Anzeige, wie weit die beiden in Helligkeit, Sättigung und Farbton auseinanderliegen, mit der Richtung, etwa „Richtung Orange“. Ein Klick entfernt die Referenz wieder.</dd>
+      </dl>
+
       <h2 id="history">Protokoll und Schnappschüsse</h2>
       <p>⌘Z (Strg+Z) widerruft, ⇧⌘Z oder ⌘Y (Strg+Y) wiederholt. Das <strong>Protokoll</strong> unten in der Werkzeugspalte listet die Schritte des geöffneten Fotos; ein Klick auf einen Schritt geht dorthin zurück. Rawtonic behält, solange es geöffnet ist, die letzten 50 Schritte jedes der letzten 100 Fotos, die du bearbeitet hast.</p>
-      <p><strong>Schnappschüsse</strong> bewahren eine Bearbeitung dauerhaft unter einem Namen: + speichert die aktuelle Bearbeitung, die Kamera neben einem Protokollschritt speichert diesen Schritt. Einen Schnappschuss wiederherzustellen ist selbst ein Schritt, den Widerrufen zurücknimmt, so verlierst du beim Ausprobieren nie deine aktuelle Bearbeitung. Schnappschüsse werden mit dem Foto in der Bibliothek gespeichert.</p>
+      <p><strong>Schnappschüsse</strong> bewahren eine Bearbeitung dauerhaft unter einem Namen: + speichert die aktuelle Bearbeitung, die Kamera neben einem Protokollschritt speichert diesen Schritt. Einen Schnappschuss wiederherzustellen ist selbst ein Schritt, den Widerrufen zurücknimmt, so verlierst du beim Ausprobieren nie deine aktuelle Bearbeitung. <strong>Neuer Schnappschuss</strong> (⇧⌘N, Strg+Umschalt+N) tut dasselbe wie + über die Tastatur. Schnappschüsse werden mit dem Foto in der Bibliothek gespeichert.</p>
 
       {{shot "develop-history-snapshots" "Protokoll und Schnappschüsse mit drei benannten Schnappschüssen"}}
 
@@ -58,11 +79,12 @@
         <dt id="previous">Vom vorherigen Foto</dt>
         <dd>⌥⌘V (Strg+Alt+V) setzt die Bearbeitung des Fotos ein, das du davor offen hattest, der schnellste Weg durch eine Serie im selben Licht.</dd>
         <dt id="sync">Synchronisieren</dt>
-        <dd>Wähle im Filmstreifen mehrere Fotos aus und drück ⇧⌘S (Strg+Umschalt+S): Die Bearbeitung des geöffneten Fotos geht an alle, mit derselben Werkzeugauswahl wie beim Kopieren.</dd>
+        <dd>Wähle im Filmstreifen mehrere Fotos aus und drück ⇧⌘S (Strg+Umschalt+S): Die Bearbeitung des geöffneten Fotos geht an alle, mit derselben Werkzeugauswahl wie beim Kopieren. <strong>Markierte Fotos auswählen</strong> (Menü Bearbeiten) wählt jedes markierte Foto der Ansicht aus, so geht das Synchronisieren genau an deine Auswahl.</dd>
         <dt id="per-tool">Ein Werkzeug</dt>
         <dd>Der Kopierknopf jedes Werkzeugs kopiert oder überträgt nur dieses Werkzeug, etwa nur den Weißabgleich.</dd>
       </dl>
       <p>Eingesetzte Ebenen kommen zu den eigenen Ebenen jedes Fotos dazu. KI-Auswahlen wie Himmel oder Motiv werden auf jedem Foto neu erkannt, so passt eine eingesetzte Himmelsmaske zum Himmel dieses Fotos.</p>
+      <p>⌘F (Strg+F) holt das Suchfeld der Bibliothek auch aus Entwickeln hervor.</p>
       <p><strong>Anpassungen zurücksetzen</strong> (⇧⌘R, Strg+Umschalt+R) kehrt zu den Entwicklungsstandards des Fotos zurück; <strong>Auf neutral zurücksetzen</strong> zu gar keinen Anpassungen.</p>
 
       <h2 id="export">Aus Entwickeln exportieren</h2>
