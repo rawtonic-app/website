@@ -82,42 +82,42 @@
     }
   ],
   "whatsNew": {
-    "version": "0.1.0-alpha.24",
+    "version": "0.1.0-alpha.25",
     "en": {
-      "summary": "Dehaze closer to Camera Raw, a vectorscope that shows the colour under the pointer and what clips, Select Sky that leaves snow alone, and AI Denoise that gives its memory back.",
+      "summary": "Slider Keys for fast edits from the keyboard, Remove from Library that keeps your files, an Alt-drag view of what clips, and sample points and a reference photo for the scopes.",
       "items": [
         {
-          "title": "Dehaze that keeps its light.",
-          "text": "In new edits, raised Dehaze turns warm-lit walls and interiors much less mustard or olive, and it darkens the light tones much less, so the photo keeps its steps between tones and comes far closer to Camera Raw at the same value. Dehaze from Lightroom and Camera Raw edits comes over closer to its look."
+          "title": "Edit from the keyboard.",
+          "text": "Hold a letter such as Q for Exposure or A for Highlights, then press the arrow keys, turn the wheel or drag over the photo to change that slider; Space resets it. A quick tap still does what it always did. The tone curve takes Lightroom's keys and has a right-click menu to reset, copy and paste a curve."
         },
         {
-          "title": "A closer look at colour.",
-          "text": "Hover the photo and a ring on the vectorscope shows where the colour under the pointer lies. The 2× button spreads faint colours such as skin, the rim lights up in the hues that clip, and an optional skin range shows where most skin tones fall."
+          "title": "See what clips while you drag.",
+          "text": "Hold Alt (Option) while dragging Exposure, Highlights, Whites, Shadows or Blacks: the photo turns black or white and shows only the pixels that clip, in the colour of the channel that clips."
         },
         {
-          "title": "Smarter skies, lighter on memory.",
-          "text": "Select Sky takes far less sunlit snow, snowy treetops and pale roofs for sky. AI Denoise gives its memory back after a minute without use. Scans take the date you set in Capture One when you import its catalog, and a photo that shares its file with another can have just its one name moved to the Trash."
+          "title": "Measure and compare colour.",
+          "text": "Place up to 20 numbered sample points that follow every edit live, let the histogram and scopes describe just one layer, and pin any photo as the vectorscope's reference to see how your edit's colours differ from it. Remove from Library takes photos out of the library while their files stay on disk."
         }
       ],
-      "note": "To update, click Install update in the update notice or replace the app as usual. Your libraries, sessions and saved edits stay as they are and keep their look; the new Dehaze and Select Sky apply to new edits."
+      "note": "To update, click Install update in the update notice or replace the app as usual. Your saved edits keep their look. Libraries are upgraded when you open them, after which an older Rawtonic cannot open them."
     },
     "de": {
-      "summary": "Dunst entfernen näher an Camera Raw, ein Vektorskop, das die Farbe unter dem Zeiger und Beschnittenes zeigt, eine Himmelsauswahl, die Schnee in Ruhe lässt, und KI-Entrauschen, das seinen Speicher wieder freigibt.",
+      "summary": "Regler-Tasten für schnelles Bearbeiten mit der Tastatur, „Aus Bibliothek entfernen“, das deine Dateien behält, eine Ansicht des Beschnitts beim Ziehen mit Alt, dazu Messpunkte und ein Referenzfoto für die Scopes.",
       "items": [
         {
-          "title": "Dunst entfernen, das sein Licht behält.",
-          "text": "In neuen Bearbeitungen färbt ein angehobenes Dunst entfernen warm beleuchtete Wände und Innenräume viel weniger senf- oder olivgrün und dunkelt die hellen Töne viel weniger ab: Die Abstufungen zwischen den Tönen bleiben, und das Foto kommt beim selben Wert viel näher an Camera Raw. Dunst entfernen aus Lightroom- und Camera-Raw-Bearbeitungen kommt näher an deren Wirkung herüber."
+          "title": "Mit der Tastatur bearbeiten.",
+          "text": "Halte einen Buchstaben, etwa Q für Belichtung oder A für Lichter, und drück die Pfeiltasten, dreh am Mausrad oder zieh über das Foto, um diesen Regler zu ändern; die Leertaste setzt ihn zurück. Ein kurzes Tippen tut weiter, was es immer getan hat. Die Gradationskurve kennt die Tasten aus Lightroom und hat ein Kontextmenü zum Zurücksetzen, Kopieren und Einfügen einer Kurve."
         },
         {
-          "title": "Genauer auf die Farbe sehen.",
-          "text": "Fährst du über das Foto, zeigt ein Ring im Vektorskop, wo die Farbe unter dem Zeiger liegt. Die Taste 2× zieht schwache Farben wie Haut auseinander, der Rand leuchtet in den Farbtönen auf, die beschnitten werden, und ein zuschaltbarer Hautbereich zeigt, wo die meisten Hauttöne liegen."
+          "title": "Beim Ziehen sehen, was beschnitten wird.",
+          "text": "Halte Alt (Option) beim Ziehen von Belichtung, Lichtern, Weiß, Tiefen oder Schwarz: Das Foto wird schwarz oder weiß und zeigt nur die Pixel, die beschnitten werden, in der Farbe des betroffenen Kanals."
         },
         {
-          "title": "Klügere Himmel, sparsamer mit Speicher.",
-          "text": "Die Himmelsauswahl hält sonnigen Schnee, verschneite Baumwipfel und helle Dächer viel seltener für Himmel. KI-Entrauschen gibt seinen Speicher nach einer Minute ohne Nutzung wieder frei. Scans übernehmen beim Import eines Capture-One-Katalogs das dort gesetzte Datum, und bei einem Foto, das seine Datei mit einem anderen teilt, kannst du nur seinen einen Namen in den Papierkorb legen."
+          "title": "Farbe messen und vergleichen.",
+          "text": "Setz bis zu 20 nummerierte Messpunkte, die jeder Bearbeitung live folgen, lass Histogramm und Scopes nur eine Ebene beschreiben, und leg ein beliebiges Foto als Referenz des Vektorskops fest, um zu sehen, wie die Farben deiner Bearbeitung davon abweichen. „Aus Bibliothek entfernen“ nimmt Fotos aus der Bibliothek, ihre Dateien bleiben auf der Festplatte."
         }
       ],
-      "note": "Zum Aktualisieren klickst du im Update-Hinweis auf „Update installieren“ oder ersetzt die App wie gewohnt. Bibliotheken, Sitzungen und gespeicherte Bearbeitungen bleiben erhalten und sehen aus wie bisher; das neue Dunst entfernen und die neue Himmelsauswahl gelten für neue Bearbeitungen."
+      "note": "Zum Aktualisieren klickst du im Update-Hinweis auf „Update installieren“ oder ersetzt die App wie gewohnt. Gespeicherte Bearbeitungen sehen aus wie bisher. Bibliotheken werden beim Öffnen aktualisiert; danach kann eine ältere Rawtonic-Version sie nicht mehr öffnen."
     }
   }
 }
