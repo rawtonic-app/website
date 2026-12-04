@@ -37,6 +37,17 @@
       <h2 id="sliders">Sliders</h2>
       <p>Drag a slider, or its name, to change it; double-click either to reset it; click the number to type a value. A small tick under each slider marks its default. <strong>Press and hold a slider’s name</strong> for a quarter of a second to see the photo with just that slider at its default; let go and your setting is back exactly. Nothing changes and no history step is added, so it is a quick “what does this slider do here?”.</p>
 
+      <h2 id="slider-keys">Slider Keys</h2>
+      <p>Change the main sliders without looking for them: <strong>hold a letter</strong>, then press <kbd>↑</kbd> or <kbd>→</kbd> to raise and <kbd>↓</kbd> or <kbd>←</kbd> to lower, turn the wheel anywhere in the window, or drag over the photo. Space resets the held slider. Shift takes bigger steps, Alt/Option finer ones.</p>
+      <dl>
+        <dt id="slider-keys-letters">The letters</dt>
+        <dd><kbd>Q</kbd> Exposure, <kbd>W</kbd> Contrast, <kbd>E</kbd> Brightness, <kbd>R</kbd> Saturation, <kbd>A</kbd> Highlights, <kbd>S</kbd> Shadows, <kbd>D</kbd> Whites, <kbd>F</kbd> Blacks, <kbd>Z</kbd> Clarity, <kbd>T</kbd> Temperature. Each slider’s tooltip names its letter.</dd>
+      </dl>
+      <p>A short tap on the letter still does what it always did (a tool or a view); only holding it picks the slider. While you hold it, the slider’s row lights up and shows its value. A whole hold is one History step. In the Layers tab the held key moves the selected layer’s slider. Tint, Vibrance, Structure and Dehaze have no letter at first: give them one, or change any of the others, in Settings → Controls under <strong>Slider keys</strong>.</p>
+
+      <h2 id="tone-curve">Tone curve</h2>
+      <p>Click the curve to add a point and drag it to shape the curve. Shift-drag moves a point straight up and down only, Alt/Option-drag moves it in fine steps, and Alt/Option-click adds a point exactly on the curve, so the line does not jump under the click. Right-click the curve for <strong>Reset Channel</strong>, <strong>Reset All Channels</strong>, <strong>Copy Curve</strong> and <strong>Paste Curve</strong>: a copied curve pastes onto the channel shown, here or on another photo.</p>
+
       <h2 id="before-after">Before and after</h2>
       <ul>
         <li><strong>Hold <kbd>\</kbd></strong> to see the whole photo as it was before your edits; let go to return. ⌘\ (Ctrl+\) keeps the before until you press it again.</li>
@@ -45,9 +56,19 @@
         <li><kbd>J</kbd> shows the clipping warnings: where highlights or shadows lose their detail.</li>
       </ul>
 
+      <h2 id="scopes">Histogram, scopes and sample points</h2>
+      <dl>
+        <dt id="sample-points">Sample points</dt>
+        <dd>With the scopes shown, <strong>Place</strong> (under the scopes) puts up to 20 numbered points on the photo: click to place one, drag it to move it, Alt-click or Delete to remove it, Esc when you are done; <strong>Clear</strong> removes them all. The list shows each point’s colour in RGB, L*a*b* or HSL and its brightness, and follows every edit live. The points also show as numbers on the vectorscope and the histogram. They belong to your view of the photo, not to the edit, so they never appear in an export.</dd>
+        <dt id="scopes-layer">One layer</dt>
+        <dd>While a layer is selected, the histogram and the scopes describe only that layer’s part of the photo, and the clipping triangles light only for clipping inside it. Its name shows above the histogram: click it to pin it, so the scopes keep describing that layer while you work in other tools; <strong>Whole photo</strong> goes back to the whole picture.</dd>
+        <dt id="scopes-reference">A reference photo on the vectorscope</dt>
+        <dd>To match colours to another photo, pin it as the vectorscope reference (from the photo’s context menu in the Library or Develop, or <strong>Use this photo</strong> under the vectorscope). The vectorscope then shows the open photo in azure, the reference in orange and where they overlap in white. Place a reference point (×) on the reference photo: with a sample point on your photo, the readout shows how far the two differ in brightness, saturation and hue, with the direction, such as “toward orange”. One click clears the reference.</dd>
+      </dl>
+
       <h2 id="history">History and snapshots</h2>
       <p>⌘Z (Ctrl+Z) undoes, ⇧⌘Z or ⌘Y (Ctrl+Y) redoes. <strong>History</strong>, at the bottom of the tool column, lists the steps of the open photo; click one to go back to it. Rawtonic keeps the last 50 steps of each of the last 100 photos you edited while it is open.</p>
-      <p><strong>Snapshots</strong> keep an edit under a name for good: + saves the current edit, the camera beside a history step saves that step. Restoring a snapshot is itself a step that Undo takes back, so trying a snapshot never loses your current edit. Snapshots are kept with the photo in the library.</p>
+      <p><strong>Snapshots</strong> keep an edit under a name for good: + saves the current edit, the camera beside a history step saves that step. Restoring a snapshot is itself a step that Undo takes back, so trying a snapshot never loses your current edit. <strong>New Snapshot</strong> (⇧⌘N, Ctrl+Shift+N) does the same as + from the keyboard. Snapshots are kept with the photo in the library.</p>
 
       {{shot "develop-history-snapshots" "the History and Snapshots dock with three named snapshots"}}
 
@@ -58,11 +79,12 @@
         <dt id="previous">From the previous photo</dt>
         <dd>⌥⌘V (Ctrl+Alt+V) pastes the edit of the photo you had open before, the quickest way through a series shot in the same light.</dd>
         <dt id="sync">Sync</dt>
-        <dd>Select several photos in the filmstrip and press ⇧⌘S (Ctrl+Shift+S): the open photo’s edit goes to all of them, with the same choice of tools as Copy.</dd>
+        <dd>Select several photos in the filmstrip and press ⇧⌘S (Ctrl+Shift+S): the open photo’s edit goes to all of them, with the same choice of tools as Copy. <strong>Select Flagged Photos</strong> (Edit menu) selects every picked photo in view, so Sync goes to exactly your picks.</dd>
         <dt id="per-tool">One tool</dt>
         <dd>Each tool’s copy button copies or applies just that tool, for example only the white balance.</dd>
       </dl>
       <p>Pasted layers join each photo’s own. AI selections such as Sky or Subject are detected again on each photo, so a pasted sky mask fits that photo’s sky.</p>
+      <p>⌘F (Ctrl+F) brings up the Library’s search field from Develop too.</p>
       <p><strong>Reset Adjustments</strong> (⇧⌘R, Ctrl+Shift+R) goes back to the photo’s develop defaults; <strong>Reset to Neutral</strong> goes back to no adjustments at all.</p>
 
       <h2 id="export">Exporting from Develop</h2>
