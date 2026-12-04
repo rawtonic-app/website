@@ -51,10 +51,48 @@ function arrayLiteral(ts, name) {
 }
 const strings = (s) => [...s.matchAll(/'([^']*)'/g)].map((m) => m[1]);
 
+// A generated block of entries, as the app writes its Slider Keys:
+//   ...([ ['exposure', 'KeyQ', 'key.of.name'], … ] as const).map(([name, code, description]): KeybindDefinition => ({
+//     action: `slider_${name}`, description, defaultCombo: code ? [code] : [], section: 'sliders' }))
+// Each tuple becomes the entry the template gives; a field the parser cannot
+// evaluate stops the build like any unreadable entry.
+const GENERATED = /\.\.\.\(\s*\[([\s\S]*?)\]\s*as\s+const\s*\)\s*\.map\(\s*\(\s*\[([^\]]*)\]\s*\)[^=]*=>\s*\(\{([\s\S]*?)\}\)\s*\)/g;
+function expandGenerated(block) {
+  const [, tuples, params, template] = block;
+  const names = params.split(',').map((s) => s.trim());
+  const rows = [...tuples.matchAll(/\[([^[\]]*)\]/g)].map((m) => m[1].split(',').map((s) => s.trim()).filter(Boolean)
+    .map((v) => (v === 'null' ? null : /^'[^']*'$/.test(v) ? v.slice(1, -1) : (() => { throw new Error(`keyboard shortcuts: cannot read the generated keymap value ${v}`); })())));
+  const fields = template.split(/,(?![^[]*\])/).map((s) => s.trim()).filter(Boolean);
+  return rows.map((row) => {
+    if (row.length !== names.length) throw new Error(`keyboard shortcuts: a generated keymap row has ${row.length} of ${names.length} values`);
+    const vars = Object.fromEntries(names.map((n, i) => [n, row[i]]));
+    const value = (expr) => {
+      let m;
+      if (expr in vars) return vars[expr];
+      if ((m = expr.match(/^'([^']*)'$/))) return m[1];
+      if ((m = expr.match(/^`([^`]*)`$/))) return m[1].replace(/\$\{(\w+)\}/g, (_, n) => { if (!(n in vars)) throw new Error(`keyboard shortcuts: unknown ${n} in a generated keymap entry`); return vars[n]; });
+      if ((m = expr.match(/^(\w+)\s*\?\s*\[\s*(\w+)\s*\]\s*:\s*\[\s*\]$/)) && m[1] in vars && m[2] in vars) return vars[m[1]] ? [vars[m[2]]] : [];
+      throw new Error(`keyboard shortcuts: cannot read the generated keymap field ${expr}`);
+    };
+    const def = {};
+    for (const f of fields) {
+      const m = f.match(/^(\w+)(?:\s*:\s*([\s\S]+))?$/);
+      if (!m) throw new Error(`keyboard shortcuts: cannot read the generated keymap field ${f}`);
+      def[m[1]] = value(m[2] === undefined ? m[1] : m[2].trim());
+    }
+    if (typeof def.action !== 'string' || typeof def.description !== 'string' || typeof def.section !== 'string' || !Array.isArray(def.defaultCombo)) {
+      throw new Error(`keyboard shortcuts: cannot read the generated keymap entry ${template.replace(/\s+/g, ' ').slice(0, 120)}`);
+    }
+    return { action: def.action, description: def.description, section: def.section, combos: def.defaultCombo.length ? [def.defaultCombo] : [] };
+  });
+}
+
 export function parseKeymap(ts) {
   const sections = [...arrayLiteral(ts, 'KEYBIND_SECTIONS').matchAll(/\{\s*id:\s*'(\w+)',\s*label:\s*'([\w.]+)'\s*\}/g)]
     .map((m) => ({ id: m[1], label: m[2] }));
-  const body = arrayLiteral(ts, 'KEYBIND_DEFINITIONS');
+  const full = arrayLiteral(ts, 'KEYBIND_DEFINITIONS');
+  const generated = [...full.matchAll(GENERATED)].flatMap(expandGenerated);
+  const body = full.replace(GENERATED, '');
   const entries = body.match(/\{[^{}]*\}/g) ?? [];
   const defs = entries.map((e) => {
     const field = (k) => (e.match(new RegExp(`\\b${k}:\\s*'([^']*)'`)) || [])[1];
@@ -69,6 +107,7 @@ export function parseKeymap(ts) {
   });
   const count = (body.match(/\baction:/g) || []).length;
   if (defs.length !== count || !sections.length) throw new Error(`keyboard shortcuts: read ${defs.length} of ${count} keymap entries and ${sections.length} sections`);
+  defs.push(...generated);
   for (const d of defs) if (!sections.some((s) => s.id === d.section)) throw new Error(`keyboard shortcuts: ${d.action} has unknown section ${d.section}`);
   return { sections, defs };
 }

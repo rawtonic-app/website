@@ -23,5 +23,17 @@ export const KEYBIND_DEFINITIONS: KeybindDefinition[] = [
   },
   { action: 'copy_files', description: 'appMenu.items.copy_files', defaultCombo: [], section: 'library' },
   { action: 'zoom_in', description: 'appMenu.items.zoom_in', defaultCombo: ['ctrl', 'Equal'], section: 'view' },
-  { action: 'show_original', description: 'appMenu.items.show_original', defaultCombo: ['Backslash'], section: 'view' }
+  { action: 'show_original', description: 'appMenu.items.show_original', defaultCombo: ['Backslash'], section: 'view' },
+  // Generated entries, as the app writes its Slider Keys.
+  ...(
+    [
+      ['exposure', 'KeyQ', 'appMenu.items.slider_exposure'],
+      ['tint', null, 'appMenu.items.slider_tint']
+    ] as const
+  ).map(([name, code, description]): KeybindDefinition => ({
+    action: `slider_${name}`,
+    description,
+    defaultCombo: code ? [code] : [],
+    section: 'view'
+  }))
 ];
