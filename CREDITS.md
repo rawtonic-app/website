@@ -42,6 +42,10 @@ The documentation pages (`/docs/`) show screenshots of the same demo, made by ea
 
 Licence statements were read from each post on 24 October 2026 ("This file is licensed Creative Commons, By-Attribution, Share-Alike" linking to CC BY-SA 4.0; "Image is CC-BY"; "Both are CC0").
 
+## Portrait in the People mask screenshot
+
+`site/assets/shot-masks-people-parts*` shows Rawtonic's People mask on "Portrait of a woman posing in Bois de Roly, Belgium (DSC04691)" by Benoit Brummer (Wikimedia Commons user Trougnouf), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), source [commons.wikimedia.org/wiki/File:Portrait_of_a_woman_posing_in_Bois_de_Roly,_Belgium_(DSC04691).jpg](https://commons.wikimedia.org/wiki/File:Portrait_of_a_woman_posing_in_Bois_de_Roly,_Belgium_(DSC04691).jpg) (original file SHA-256 b82f29486ba7309a7b05e00978da24e2c087a1327d60370e64ce62fa36a01321). The Commons page carries the `{{consent}}` statement: the uploader asserts that all identifiable persons shown consented to publication. The capture is cropped and scaled; the photographer does not endorse Rawtonic. The photo file itself is not part of this repository. The credit is shown beside the picture on the Masks page and on the credits page.
+
 ## Fonts
 
 Hanken Grotesk, SIL Open Font License (`site/assets/fonts/OFL.txt`).
