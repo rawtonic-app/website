@@ -1,64 +1,64 @@
 {
   "_comment": "The one place for release facts. scripts/release.sh (app repository, stage site) writes version, date, tag and the files from the release's assets; whatsNew (the home page's 'New in' block, en and de) is written with the release's CHANGELOG section. Then `node scripts/build.mjs --strict`. TBD values, a whatsNew of another version and stale version text are refused by --strict and therefore by scripts/deploy.sh.",
-  "version": "0.1.0-alpha.25",
-  "date": "2026-12-04",
-  "dateText": "4 December 2026",
-  "tag": "v0.1.0-alpha.25",
+  "version": "0.1.0-alpha.26",
+  "date": "2026-12-06",
+  "dateText": "6 December 2026",
+  "tag": "v0.1.0-alpha.26",
   "mac": {
-    "file": "Rawtonic_0.1.0-alpha.25_aarch64.dmg",
+    "file": "Rawtonic_0.1.0-alpha.26_aarch64.dmg",
     "size": "44 MiB",
-    "sha256": "1683601286723a59372fb1bb00d5f8f53b645a7fdd26438ac0d76d7e3304c61f"
+    "sha256": "a7a1895ef8288cd786912190dccd8c158e4829a5183987f04a7ba3d6e575f2cf"
   },
   "macIntel": {
-    "file": "Rawtonic_0.1.0-alpha.25_x86_64.dmg",
+    "file": "Rawtonic_0.1.0-alpha.26_x86_64.dmg",
     "size": "51 MiB",
-    "sha256": "034099d5d2a256af5b421318181c5b28e0278a90ceefbd6800d2f2e5484a363c"
+    "sha256": "dc42143426e882fd58cda6907deded6f52f89cee8c513f33ec7c9c2daf2bd7d7"
   },
   "linux": {
-    "file": "Rawtonic_0.1.0-alpha.25_amd64.AppImage",
+    "file": "Rawtonic_0.1.0-alpha.26_amd64.AppImage",
     "size": "135 MiB",
-    "sha256": "ee7505608a20846c642565bc625e2b3570e9b7e5f90047f07801f8ae99f9f976"
+    "sha256": "74cda58c145e3f19d94ebed02abb16ebbc25c0df875646536e57262d4cbae835"
   },
   "windows": {
-    "file": "Rawtonic_0.1.0-alpha.25_x64.msi",
+    "file": "Rawtonic_0.1.0-alpha.26_x64.msi",
     "size": "58 MiB",
-    "sha256": "68d57805615bc6a3d834e7237d0a152e688f15fd5cd7d7e32f42bfbddcb65f80"
+    "sha256": "b9a1d6e2e8edbb456163ee388b5c2d86459563a029e37beaee5a418bf9109c7f"
   },
   "otherAssets": [
     {
-      "file": "Rawtonic_0.1.0-alpha.25_aarch64.app.tar.gz",
+      "file": "Rawtonic_0.1.0-alpha.26_aarch64.app.tar.gz",
       "size": "44 MiB",
-      "sha256": "f07206ef7024a89d6c36ed9e2ffca8916d0c93f7ddb4544b9172512325276d27"
+      "sha256": "293d13fc5a960f233911ec977b266e4d5e3667606a73858091272b3c6851573e"
     },
     {
-      "file": "Rawtonic_0.1.0-alpha.25_amd64.AppImage.zsync",
+      "file": "Rawtonic_0.1.0-alpha.26_amd64.AppImage.zsync",
       "size": "0 MiB",
-      "sha256": "330d361659d8e32f5812e08b008a04f158e3a4ba5fed8eb23f4affc4623fde38"
+      "sha256": "6239731b2b447b718aafa5620270abccfbc175484855e604118058c6f22b0e1b"
     },
     {
-      "file": "Rawtonic_0.1.0-alpha.25_x64-portable.zip",
+      "file": "Rawtonic_0.1.0-alpha.26_x64-portable.zip",
       "size": "60 MiB",
-      "sha256": "b2f02de6d6df38f7c13a8f3c0e8bfedb653bd639d7290ef0ab7fabc204b8d077"
+      "sha256": "aaf4796a46f1f7f5e59c2dd2531dbc5c658bd7177072e416117347dcceb57ce4"
     },
     {
-      "file": "Rawtonic_0.1.0-alpha.25_x64-setup.exe",
+      "file": "Rawtonic_0.1.0-alpha.26_x64-setup.exe",
       "size": "41 MiB",
-      "sha256": "b1eb6faabf8bf817e10396e367ef384dcc786960646d3035fe4b70adc57466a7"
+      "sha256": "d7d388092b6d8edeef8740e215cf85d05808e3bc3bcabe293f8b1ff7c850d454"
     },
     {
-      "file": "Rawtonic_0.1.0-alpha.25_x86_64.app.tar.gz",
+      "file": "Rawtonic_0.1.0-alpha.26_x86_64.app.tar.gz",
       "size": "51 MiB",
-      "sha256": "c50cc76099a3e8caf2dabbcba431d411d7ddf9512ac9560a882fc5b095530bcd"
+      "sha256": "4565f0842fa673a69c938ee2f18ee0de2fa4f345f719ba5867ea5802c54e36a5"
     },
     {
       "file": "SHA256SUMS-windows.txt",
       "size": "0 MiB",
-      "sha256": "ad84f52f6c5c69ad507336ffafba0e8919339a15ad3888b9d95e605c566d148b"
+      "sha256": "5ea99c45f263dbbf6bd4e626cff62fe8ac6ef1ee7bf7a56a805f2d9d6ad604cf"
     },
     {
       "file": "latest.json",
       "size": "0 MiB",
-      "sha256": "293e98cbb13b1739b0410f231ed1a970a3f1b4e4e0c33ecb5d8d27d9023a8b70"
+      "sha256": "bdd9fa8c4c4c5a2f35169445f22dda0d6342985446320f62c122d452e011f4cf"
     },
     {
       "file": "libgphoto2-2.5.34.tar.bz2",
@@ -78,46 +78,46 @@
     {
       "file": "SHA256SUMS.txt",
       "size": "0 MiB",
-      "sha256": "028f1efb41db96543e2b84193dc5885be19a5ec97ed0d2c3f6143005f8127b40"
+      "sha256": "edb45ef009b1937826477427e768804d5dd32e2299358451a5c62674759a5927"
     }
   ],
   "whatsNew": {
-    "version": "0.1.0-alpha.25",
+    "version": "0.1.0-alpha.26",
     "en": {
-      "summary": "Slider Keys for fast edits from the keyboard, Remove from Library that keeps your files, an Alt-drag view of what clips, and sample points and a reference photo for the scopes.",
+      "summary": "An import grid sorted by capture time where you pick whole days, a Negative tool for scanned film, much faster import thumbnails, and a zoomed photo that stops at its edge.",
       "items": [
         {
-          "title": "Edit from the keyboard.",
-          "text": "Hold a letter such as Q for Exposure or A for Highlights, then press the arrow keys, turn the wheel or drag over the photo to change that slider; Space resets it. A quick tap still does what it always did. The tone curve takes Lightroom's keys and has a right-click menu to reset, copy and paste a curve."
+          "title": "Import by day.",
+          "text": "The import grid shows your photos in the order they were taken, under a header for each day; tick a day to pick all of its photos. The import copies and numbers them in the order you see. Thumbnails of Fujifilm RAF and many other RAWs appear several times faster, most of all from slow drives such as card readers, and a card in a Mac's own SD slot is found again on macOS 26."
         },
         {
-          "title": "See what clips while you drag.",
-          "text": "Hold Alt (Option) while dragging Exposure, Highlights, Whites, Shadows or Blacks: the photo turns black or white and shows only the pixels that clip, in the colour of the channel that clips."
+          "title": "Develop film negatives.",
+          "text": "The new Negative tool turns a scanned colour or black-and-white negative into a positive right in Develop. It finds the film base by itself or where you pick it, and lets you set print exposure, grade and colour balance. Every other tool works on the positive, and no extra copies are written."
         },
         {
-          "title": "Measure and compare colour.",
-          "text": "Place up to 20 numbered sample points that follow every edit live, let the histogram and scopes describe just one layer, and pin any photo as the vectorscope's reference to see how your edit's colours differ from it. Remove from Library takes photos out of the library while their files stay on disk."
+          "title": "Calmer viewing, safer exports.",
+          "text": "A zoomed photo stops at its edge when you pan, and stepping quickly between portrait and landscape photos no longer flashes or stretches the one you left. Exports with Keep both number photos with the same name in batch order, and Replace if changed never overwrites an export you edited meanwhile."
         }
       ],
-      "note": "To update, click Install update in the update notice or replace the app as usual. Your saved edits keep their look. Libraries are upgraded when you open them, after which an older Rawtonic cannot open them."
+      "note": "To update, click Install update in the update notice or replace the app as usual. Your saved edits keep their look."
     },
     "de": {
-      "summary": "Regler-Tasten für schnelles Bearbeiten mit der Tastatur, „Aus Bibliothek entfernen“, das deine Dateien behält, eine Ansicht des Beschnitts beim Ziehen mit Alt, dazu Messpunkte und ein Referenzfoto für die Scopes.",
+      "summary": "Ein Import-Raster nach Aufnahmezeit, in dem du ganze Tage auswählst, ein Negativ-Werkzeug für gescannten Film, viel schnellere Import-Vorschauen und ein vergrößertes Foto, das an seinem Rand stehen bleibt.",
       "items": [
         {
-          "title": "Mit der Tastatur bearbeiten.",
-          "text": "Halte einen Buchstaben, etwa Q für Belichtung oder A für Lichter, und drück die Pfeiltasten, dreh am Mausrad oder zieh über das Foto, um diesen Regler zu ändern; die Leertaste setzt ihn zurück. Ein kurzes Tippen tut weiter, was es immer getan hat. Die Gradationskurve kennt die Tasten aus Lightroom und hat ein Kontextmenü zum Zurücksetzen, Kopieren und Einfügen einer Kurve."
+          "title": "Nach Tagen importieren.",
+          "text": "Das Import-Raster zeigt deine Fotos in der Reihenfolge, in der sie aufgenommen wurden, unter einer Überschrift für jeden Tag; hak einen Tag an, um alle seine Fotos zu wählen. Der Import kopiert und nummeriert sie in der Reihenfolge, die du siehst. Vorschauen von Fujifilm-RAF und vielen anderen RAWs erscheinen mehrfach schneller, vor allem von langsamen Laufwerken wie Kartenlesern, und eine Karte im SD-Steckplatz eines Macs wird unter macOS 26 wieder erkannt."
         },
         {
-          "title": "Beim Ziehen sehen, was beschnitten wird.",
-          "text": "Halte Alt (Option) beim Ziehen von Belichtung, Lichtern, Weiß, Tiefen oder Schwarz: Das Foto wird schwarz oder weiß und zeigt nur die Pixel, die beschnitten werden, in der Farbe des betroffenen Kanals."
+          "title": "Filmnegative entwickeln.",
+          "text": "Das neue Werkzeug Negativ macht aus einem gescannten Farb- oder Schwarzweißnegativ direkt in Entwickeln ein Positiv. Es findet die Filmbasis selbst oder dort, wo du sie aufnimmst, und du stellst Printbelichtung, Gradation und Farbabgleich ein. Alle anderen Werkzeuge wirken auf das Positiv, und es entstehen keine zusätzlichen Kopien."
         },
         {
-          "title": "Farbe messen und vergleichen.",
-          "text": "Setz bis zu 20 nummerierte Messpunkte, die jeder Bearbeitung live folgen, lass Histogramm und Scopes nur eine Ebene beschreiben, und leg ein beliebiges Foto als Referenz des Vektorskops fest, um zu sehen, wie die Farben deiner Bearbeitung davon abweichen. „Aus Bibliothek entfernen“ nimmt Fotos aus der Bibliothek, ihre Dateien bleiben auf der Festplatte."
+          "title": "Ruhigeres Ansehen, sicherere Exporte.",
+          "text": "Ein vergrößertes Foto bleibt beim Verschieben an seinem Rand stehen, und schnelles Blättern zwischen Hoch- und Querformat zeigt das vorige Foto nicht mehr kurz oder verzerrt. Exporte mit „Beide behalten“ nummerieren gleichnamige Fotos in der Reihenfolge des Stapels, und „Ersetzen, wenn geändert“ überschreibt nie einen Export, den du inzwischen bearbeitet hast."
         }
       ],
-      "note": "Zum Aktualisieren klickst du im Update-Hinweis auf „Update installieren“ oder ersetzt die App wie gewohnt. Gespeicherte Bearbeitungen sehen aus wie bisher. Bibliotheken werden beim Öffnen aktualisiert; danach kann eine ältere Rawtonic-Version sie nicht mehr öffnen."
+      "note": "Zum Aktualisieren klickst du im Update-Hinweis auf „Update installieren“ oder ersetzt die App wie gewohnt. Gespeicherte Bearbeitungen sehen aus wie bisher."
     }
   }
 }
