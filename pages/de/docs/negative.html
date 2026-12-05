@@ -1,0 +1,50 @@
+<!--page {"path": "/de/docs/negative/", "title": "Negativ: gescannter Film zum Positiv", "description": "Mach aus einem gescannten Farb- oder Schwarzweißnegativ in Entwickeln ein Positiv, ohne zusätzliche Kopien, und bearbeite es mit allen anderen Werkzeugen fertig.", "docs": {"section": "basics", "order": 70, "tool": "negative", "nav": "Negativ"}} -->
+<!doctype html>
+<html lang="de">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+
+<main id="main" class="wrap">
+  <div class="docs">
+    {{docsnav}}
+    <article class="prose">
+      <h1>Negativ.</h1>
+      <p class="lead">Das Werkzeug <strong>Negativ</strong> macht aus einem gescannten Filmnegativ, farbig oder schwarzweiß, direkt in Entwickeln ein Positiv. Es funktioniert mit einem Kamerascan (einer RAW-Aufnahme des Negativs auf dem Leuchtpult) ebenso wie mit dem TIFF oder JPEG eines Scanners. Wie jede andere Bearbeitung ist es eine Einstellung, die mit dem Foto gespeichert wird: Der Scan selbst wird nie verändert, und es wird keine zusätzliche Kopie geschrieben.</p>
+
+      <h2 id="start">Ein Negativ zum Positiv machen</h2>
+      <p>Du findest das Werkzeug im Reiter <strong>Anpassen</strong> von <a href="/de/docs/develop/">Entwickeln</a>, weit oben, weil es zuerst arbeitet: Jedes Werkzeug darunter und jeder andere Reiter arbeiten dann mit dem Positiv. Solange es aus ist, zeigt die Gruppe <strong>Filmnegativ</strong> mit zwei Knöpfen:</p>
+      <ul>
+        <li><strong>Farbnegativ</strong> für Farbfilm mit seiner orangen Maske.</li>
+        <li><strong>S/W-Negativ</strong> für Schwarzweißfilm.</li>
+      </ul>
+      <p>Beide Knöpfe sehen sich das Foto an, finden die Filmbasis (die Farbe des Films, wo kein Licht hinkam) und den hellsten Teil des Bildes und wandeln das Foto damit um. <strong>Film</strong> wechselt später zwischen <strong>Farbnegativ</strong> und <strong>Schwarzweißnegativ</strong>.</p>
+
+      <h2 id="controls">Die Regler</h2>
+      <dl>
+        <dt id="film-base">Filmbasis</dt>
+        <dd>Das Farbfeld zeigt die Filmbasis, mit der umgewandelt wird. Der Zauberstab daneben, <strong>Filmbasis und Lichter finden</strong>, sucht die Filmbasis am Bildrand und die Lichter im Bild neu, etwa nachdem du den Zuschnitt geändert hast. Mit der Pipette, <strong>Filmbasis auf unbelichtetem Film aufnehmen</strong>, klickst du stattdessen auf den klaren Filmstreifen zwischen zwei Bildern; das ist die sicherste Filmbasis, wenn der Scan etwas davon zeigt.</dd>
+        <dt id="print-exposure">Printbelichtung</dt>
+        <dd>Macht das Positiv heller oder dunkler, so wie eine längere oder kürzere Belichtung des Abzugs, von −3 bis +3.</dd>
+        <dt id="print-grade">Gradation</dt>
+        <dd>Der Kontrast des Abzugs, wie eine härtere oder weichere Papiergradation.</dd>
+        <dt id="density-balance">Dichteabgleich</dt>
+        <dd><strong>Rot</strong>, <strong>Grün</strong> und <strong>Blau</strong> verschieben das Gleichgewicht der drei Farbschichten des Films, so wie die Filterung am Vergrößerer. Nimm sie für einen Farbstich, der durch alle Tonwerte geht; die Feinabstimmung machst du danach mit dem Weißabgleich.</dd>
+      </dl>
+      <p>Der Schalter des Werkzeugs schaltet die Umwandlung zum Vergleichen aus und ein; sein Zurücksetzen entfernt sie, und das Foto erscheint wieder als Negativ.</p>
+
+      <h2 id="tips">Tipps</h2>
+      <ul>
+        <li><strong>Schneide den Filmhalter weg.</strong> Leg den Zuschnitt auf das Bild selbst. Die Lichter werden dann nur innerhalb des Zuschnitts gesucht und die Filmbasis auf dem Film daneben, sodass ein helles Leuchtpult oder ein dunkler Halter um das Bild die Umwandlung nicht verfälscht. Nachdem du den Zuschnitt geändert hast, findet der Zauberstab beides neu.</li>
+        <li><strong>Alles andere arbeitet mit dem Positiv.</strong> Weißabgleich, Belichtung und die anderen Tonwert-Werkzeuge, Kurven, Farbe, Dunst entfernen, Masken, Retusche und Export sehen das Positiv, also bearbeitest du ein umgewandeltes Negativ wie jedes andere Foto.</li>
+        <li><strong>Weitere Bilder.</strong> Die Negativ-Einstellungen lassen sich wie die jedes Werkzeugs auf andere Fotos kopieren: mit dem Kopierknopf des Werkzeugs oder mit <a href="/de/docs/develop/#copy">Anpassungen kopieren</a>.</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+{{> footer}}
+</body>
+</html>
