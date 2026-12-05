@@ -82,42 +82,42 @@
     }
   ],
   "whatsNew": {
-    "version": "0.1.0-alpha.25",
+    "version": "0.1.0-alpha.26",
     "en": {
-      "summary": "Slider Keys for fast edits from the keyboard, Remove from Library that keeps your files, an Alt-drag view of what clips, and sample points and a reference photo for the scopes.",
+      "summary": "An import grid sorted by capture time where you pick whole days, a Negative tool for scanned film, much faster import thumbnails, and a zoomed photo that stops at its edge.",
       "items": [
         {
-          "title": "Edit from the keyboard.",
-          "text": "Hold a letter such as Q for Exposure or A for Highlights, then press the arrow keys, turn the wheel or drag over the photo to change that slider; Space resets it. A quick tap still does what it always did. The tone curve takes Lightroom's keys and has a right-click menu to reset, copy and paste a curve."
+          "title": "Import by day.",
+          "text": "The import grid shows your photos in the order they were taken, under a header for each day; tick a day to pick all of its photos. The import copies and numbers them in the order you see. Thumbnails of Fujifilm RAF and many other RAWs appear several times faster, most of all from a memory card, and a card in a Mac's own SD slot is found again on macOS 26."
         },
         {
-          "title": "See what clips while you drag.",
-          "text": "Hold Alt (Option) while dragging Exposure, Highlights, Whites, Shadows or Blacks: the photo turns black or white and shows only the pixels that clip, in the colour of the channel that clips."
+          "title": "Develop film negatives.",
+          "text": "The new Negative tool turns a scanned colour or black-and-white negative into a positive right in Develop. It finds the film base by itself or where you pick it, and lets you set print exposure, grade and colour balance. Every other tool works on the positive, and no extra copies are written."
         },
         {
-          "title": "Measure and compare colour.",
-          "text": "Place up to 20 numbered sample points that follow every edit live, let the histogram and scopes describe just one layer, and pin any photo as the vectorscope's reference to see how your edit's colours differ from it. Remove from Library takes photos out of the library while their files stay on disk."
+          "title": "Calmer viewing, safer exports.",
+          "text": "A zoomed photo stops at its edge when you pan, and stepping quickly between portrait and landscape photos no longer flashes or stretches the one you left. Exports with Keep both number photos with the same name in batch order, and Replace if changed never overwrites an export you edited meanwhile."
         }
       ],
-      "note": "To update, click Install update in the update notice or replace the app as usual. Your saved edits keep their look. Libraries are upgraded when you open them, after which an older Rawtonic cannot open them."
+      "note": "To update, click Install update in the update notice or replace the app as usual. Your saved edits keep their look."
     },
     "de": {
-      "summary": "Regler-Tasten für schnelles Bearbeiten mit der Tastatur, „Aus Bibliothek entfernen“, das deine Dateien behält, eine Ansicht des Beschnitts beim Ziehen mit Alt, dazu Messpunkte und ein Referenzfoto für die Scopes.",
+      "summary": "Ein Import-Raster nach Aufnahmezeit, in dem du ganze Tage auswählst, ein Negativ-Werkzeug für gescannten Film, viel schnellere Import-Vorschauen und ein vergrößertes Foto, das an seinem Rand stehen bleibt.",
       "items": [
         {
-          "title": "Mit der Tastatur bearbeiten.",
-          "text": "Halte einen Buchstaben, etwa Q für Belichtung oder A für Lichter, und drück die Pfeiltasten, dreh am Mausrad oder zieh über das Foto, um diesen Regler zu ändern; die Leertaste setzt ihn zurück. Ein kurzes Tippen tut weiter, was es immer getan hat. Die Gradationskurve kennt die Tasten aus Lightroom und hat ein Kontextmenü zum Zurücksetzen, Kopieren und Einfügen einer Kurve."
+          "title": "Nach Tagen importieren.",
+          "text": "Das Import-Raster zeigt deine Fotos in der Reihenfolge, in der sie aufgenommen wurden, unter einer Überschrift für jeden Tag; hak einen Tag an, um alle seine Fotos zu wählen. Der Import kopiert und nummeriert sie in der Reihenfolge, die du siehst. Vorschauen von Fujifilm-RAF und vielen anderen RAWs erscheinen mehrfach schneller, vor allem von einer Speicherkarte, und eine Karte im SD-Steckplatz eines Macs wird unter macOS 26 wieder erkannt."
         },
         {
-          "title": "Beim Ziehen sehen, was beschnitten wird.",
-          "text": "Halte Alt (Option) beim Ziehen von Belichtung, Lichtern, Weiß, Tiefen oder Schwarz: Das Foto wird schwarz oder weiß und zeigt nur die Pixel, die beschnitten werden, in der Farbe des betroffenen Kanals."
+          "title": "Filmnegative entwickeln.",
+          "text": "Das neue Werkzeug Negativ macht aus einem gescannten Farb- oder Schwarzweißnegativ direkt in Entwickeln ein Positiv. Es findet die Filmbasis selbst oder dort, wo du sie aufnimmst, und du stellst Printbelichtung, Gradation und Farbabgleich ein. Alle anderen Werkzeuge wirken auf das Positiv, und es entstehen keine zusätzlichen Kopien."
         },
         {
-          "title": "Farbe messen und vergleichen.",
-          "text": "Setz bis zu 20 nummerierte Messpunkte, die jeder Bearbeitung live folgen, lass Histogramm und Scopes nur eine Ebene beschreiben, und leg ein beliebiges Foto als Referenz des Vektorskops fest, um zu sehen, wie die Farben deiner Bearbeitung davon abweichen. „Aus Bibliothek entfernen“ nimmt Fotos aus der Bibliothek, ihre Dateien bleiben auf der Festplatte."
+          "title": "Ruhigeres Ansehen, sicherere Exporte.",
+          "text": "Ein vergrößertes Foto bleibt beim Verschieben an seinem Rand stehen, und schnelles Blättern zwischen Hoch- und Querformat zeigt das vorige Foto nicht mehr kurz oder verzerrt. Exporte mit „Beide behalten“ nummerieren gleichnamige Fotos in der Reihenfolge des Stapels, und „Ersetzen, wenn geändert“ überschreibt nie einen Export, den du inzwischen bearbeitet hast."
         }
       ],
-      "note": "Zum Aktualisieren klickst du im Update-Hinweis auf „Update installieren“ oder ersetzt die App wie gewohnt. Gespeicherte Bearbeitungen sehen aus wie bisher. Bibliotheken werden beim Öffnen aktualisiert; danach kann eine ältere Rawtonic-Version sie nicht mehr öffnen."
+      "note": "Zum Aktualisieren klickst du im Update-Hinweis auf „Update installieren“ oder ersetzt die App wie gewohnt. Gespeicherte Bearbeitungen sehen aus wie bisher."
     }
   }
 }
