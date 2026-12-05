@@ -88,7 +88,7 @@
       "items": [
         {
           "title": "Import by day.",
-          "text": "The import grid shows your photos in the order they were taken, under a header for each day; tick a day to pick all of its photos. The import copies and numbers them in the order you see. Thumbnails of Fujifilm RAF and many other RAWs appear several times faster, most of all from a memory card, and a card in a Mac's own SD slot is found again on macOS 26."
+          "text": "The import grid shows your photos in the order they were taken, under a header for each day; tick a day to pick all of its photos. The import copies and numbers them in the order you see. Thumbnails of Fujifilm RAF and many other RAWs appear several times faster, most of all from slow drives such as card readers, and a card in a Mac's own SD slot is found again on macOS 26."
         },
         {
           "title": "Develop film negatives.",
@@ -106,7 +106,7 @@
       "items": [
         {
           "title": "Nach Tagen importieren.",
-          "text": "Das Import-Raster zeigt deine Fotos in der Reihenfolge, in der sie aufgenommen wurden, unter einer Überschrift für jeden Tag; hak einen Tag an, um alle seine Fotos zu wählen. Der Import kopiert und nummeriert sie in der Reihenfolge, die du siehst. Vorschauen von Fujifilm-RAF und vielen anderen RAWs erscheinen mehrfach schneller, vor allem von einer Speicherkarte, und eine Karte im SD-Steckplatz eines Macs wird unter macOS 26 wieder erkannt."
+          "text": "Das Import-Raster zeigt deine Fotos in der Reihenfolge, in der sie aufgenommen wurden, unter einer Überschrift für jeden Tag; hak einen Tag an, um alle seine Fotos zu wählen. Der Import kopiert und nummeriert sie in der Reihenfolge, die du siehst. Vorschauen von Fujifilm-RAF und vielen anderen RAWs erscheinen mehrfach schneller, vor allem von langsamen Laufwerken wie Kartenlesern, und eine Karte im SD-Steckplatz eines Macs wird unter macOS 26 wieder erkannt."
         },
         {
           "title": "Filmnegative entwickeln.",
