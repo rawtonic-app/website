@@ -26,16 +26,25 @@
       <p><strong>New session or catalog…</strong> (⌘N, Ctrl+N) and <strong>Open session or catalog…</strong> (⌘O, Ctrl+O) are on the start screen and in the menu. The library’s name in the top bar opens the same choices.</p>
 
       <h2 id="import">Importing photos</h2>
-      <p><strong>Import</strong> in the top bar (⇧⌘I, Ctrl+Shift+I) opens the Import dialog; putting in a memory card opens it too, and you can drop photos or folders on the window. The photos fill the dialog; the settings sit in a column beside them: destination, file naming, metadata.</p>
+      <p><strong>Import</strong> in the top bar (⇧⌘I, Ctrl+Shift+I) opens the Import dialog; putting in a memory card opens it too, and you can drop photos or folders on the window. Any drive with a <code>DCIM</code> folder at its top counts as a memory card, also a card in a Mac’s own SD slot and an external drive that holds a camera’s <code>DCIM</code> folder. The photos fill the dialog; the settings sit in a column beside them: destination, file naming, metadata.</p>
       <ul>
         <li><strong>Copy or add.</strong> <strong>Copy to …</strong> copies the photos into the library. <strong>Add where they are</strong> lists photos from a disk without copying them. Photos on a memory card are always copied, since a card is erased and reused.</li>
         <li><strong>Every copy is checked.</strong> Each copied file is compared with its source by its SHA-256 checksum before it counts as imported. A file of the same name already there is never written over, and photos already in the library (same size and content) are marked <strong>In library</strong> and skipped.</li>
-        <li><strong>Second copy</strong> writes a backup of every photo to another disk in the same import. <strong>Eject … after the import</strong> ejects the card, but only when every photo came off it copied and verified.</li>
+        <li><strong>Second copy</strong> writes a backup of every photo to another disk in the same import. <strong>Eject … after the import</strong> ejects the card, but only when photos were copied off it and every one of them came off copied and verified; adding photos where they are never ejects a drive.</li>
         <li><strong>Look before you copy.</strong> Double-click a photo or press Space for the large view; a click or <kbd>Z</kbd> shows 100 % around the pointer, so you can check focus before anything is copied. <kbd>P</kbd> includes a photo, <kbd>X</kbd> leaves it out, <kbd>0</kbd>–<kbd>5</kbd> rate it; the rating comes into the library with it.</li>
-        <li><strong>File names and metadata.</strong> Name the copies from tokens (date, original name, counter, …) and fill creator, copyright (<code>{year}</code> becomes the capture year) and keywords from a <strong>Metadata preset</strong>. The same naming editor is used for renaming and for export.</li>
-        <li>RAW and JPEG of the same shot come in as one photo, unless you tick <strong>Import JPEGs next to RAW files as separate photos</strong>.</li>
+        <li><strong>File names and metadata.</strong> Name the copies from tokens (date, original name, counter, …; the counter <code>{seq}</code> counts in the order the grid shows) and fill creator, copyright (<code>{year}</code> becomes the capture year) and keywords from a <strong>Metadata preset</strong>. The same naming editor is used for renaming and for export.</li>
+        <li>RAW and JPEG of the same shot come in as one photo, unless you tick <strong>Import JPEGs next to RAW files as separate photos</strong>. The example file name of such a pair always shows the RAW’s name, as the import names the pair.</li>
       </ul>
-      <p>You can keep editing while an import runs; the Activity centre shows how far it is.</p>
+      <p>You can keep editing while an import runs; the Activity centre shows how far it is. Photos are copied in the order the grid shows them.</p>
+
+      <h2 id="sort-by-day">Sorting and picking by day</h2>
+      <p>The grid shows the photos in the order they were taken, under a header for each day. It appears at once; the capture times are read in the background, and the grid sorts itself when they are in. Thumbnails of Fujifilm RAF files and of many other RAW formats come up quickly, also straight from the card.</p>
+      <ul>
+        <li><strong>A whole day at once.</strong> The checkbox in a day’s header checks all photos of that day; a second click clears them. It shows a dash when only some of them are checked.</li>
+        <li><strong>Sort by</strong>, beside the thumbnail size slider, switches between <strong>Capture time</strong> and <strong>File name</strong>. File names sort numbers by their value, so IMG_9 comes before IMG_10. Rawtonic remembers your choice, and what you checked stays checked when you change it.</li>
+        <li>A photo without a capture time in the file is placed by its file date. Its day says <strong>includes file dates</strong>, and the photo’s tooltip says so too.</li>
+        <li>Shift-click checks a range in the order you see, and the import copies and numbers the photos in that order as well.</li>
+      </ul>
 
       <h2 id="hot-folder">Hot folder</h2>
       <p><strong>Hot folder</strong> in the top bar watches a folder (for example the one another program saves tethered shots to) and copies every new, complete photo into the library as it arrives, checked like an import. Each new photo can get a rating, keywords, a metadata preset and develop settings. For a camera on USB, see <a href="/docs/tethering/">Tethering</a>.</p>

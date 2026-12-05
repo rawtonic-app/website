@@ -1,0 +1,50 @@
+<!--page {"path": "/docs/negative/", "title": "Negative: scanned film to a positive", "description": "Turn a scanned colour or black-and-white film negative into a positive in Develop, without extra copies, and finish it with all the other tools.", "docs": {"section": "basics", "order": 70, "tool": "negative", "nav": "Negative"}} -->
+<!doctype html>
+<html lang="en">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+
+<main id="main" class="wrap">
+  <div class="docs">
+    {{docsnav}}
+    <article class="prose">
+      <h1>Negative.</h1>
+      <p class="lead">The <strong>Negative</strong> tool turns a scanned film negative, colour or black and white, into a positive right in Develop. It works on a camera scan (a RAW of the negative on a light table) as well as on a scanner’s TIFF or JPEG. Like every other edit it is a setting stored with the photo: the scan itself is never changed, and no extra copy is written.</p>
+
+      <h2 id="start">Turning a negative into a positive</h2>
+      <p>You find the tool in the <strong>Adjust</strong> tab of <a href="/docs/develop/">Develop</a>, near the top, because it works first: every tool below it, and every other tab, then works on the positive. As long as it is off, the group shows <strong>Film negative</strong> with two buttons:</p>
+      <ul>
+        <li><strong>Color negative</strong> for colour film, with its orange mask.</li>
+        <li><strong>B&amp;W negative</strong> for black-and-white film.</li>
+      </ul>
+      <p>Either button looks at the photo and finds the film base (the colour of the film where no light reached it) and the brightest part of the frame, and converts the photo from them. <strong>Film</strong> switches between <strong>Color negative</strong> and <strong>Black &amp; white negative</strong> later on.</p>
+
+      <h2 id="controls">The controls</h2>
+      <dl>
+        <dt id="film-base">Film base</dt>
+        <dd>The swatch shows the film base the conversion uses. The wand beside it, <strong>Find film base and highlights</strong>, finds the film base on the frame’s border and the highlights in the frame again, for example after you changed the crop. With the pipette, <strong>Pick the film base on unexposed film</strong>, you click the clear strip of film between two frames instead; that is the surest base when the scan shows some of it.</dd>
+        <dt id="print-exposure">Print exposure</dt>
+        <dd>Makes the positive brighter or darker, as a longer or shorter exposure of the print would, from −3 to +3.</dd>
+        <dt id="print-grade">Print grade</dt>
+        <dd>The contrast of the print, like a harder or softer paper grade.</dd>
+        <dt id="density-balance">Density balance</dt>
+        <dd><strong>Red</strong>, <strong>Green</strong> and <strong>Blue</strong> shift the balance of the three colour layers of the film, the way filtration does on the enlarger. Use them for a cast that runs through the whole tonal range; fine-tune with White balance afterwards.</dd>
+      </dl>
+      <p>The tool’s switch turns the conversion off and on to compare; its reset removes it, and the photo is shown as the negative again.</p>
+
+      <h2 id="tips">Tips</h2>
+      <ul>
+        <li><strong>Crop away the film holder.</strong> Set the crop to the frame itself. The highlights are then found inside the crop only, and the film base on the film beside it, so a bright light table or a dark holder around the frame does not throw the conversion off. After you change the crop, the wand finds both again.</li>
+        <li><strong>Everything else works on the positive.</strong> White balance, Exposure and the other tone tools, curves, colour, Dehaze, masks, retouching and export all see the positive, so you edit a converted negative like any other photo.</li>
+        <li><strong>Other frames.</strong> The Negative settings copy to other photos like any tool’s: with the tool’s copy button or <a href="/docs/develop/#copy">Copy adjustments</a>.</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+{{> footer}}
+</body>
+</html>
