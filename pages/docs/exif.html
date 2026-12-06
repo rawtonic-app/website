@@ -1,0 +1,48 @@
+<!--page {"path": "/docs/exif/", "title": "Metadata and EXIF: title, copyright, IPTC, camera data and position", "description": "Fill in title, creator, copyright and IPTC fields for a whole selection, see what the camera recorded, and know where each value is saved.", "docs": {"section": "library", "order": 24, "tool": "exif", "nav": "Metadata & EXIF"}} -->
+<!doctype html>
+<html lang="en">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+
+<main id="main" class="wrap">
+  <div class="docs">
+    {{docsnav}}
+    <article class="prose">
+      <h1>Metadata and EXIF.</h1>
+      <p class="lead">Two groups in the Library’s left column deal with what a photo says about itself. <strong>Metadata</strong> is what you write: title, description, creator, copyright, a comment and the IPTC fields agencies ask for. <strong>EXIF</strong> is what the camera wrote: every field in the file, readable and searchable, with the position on a map if you ask for one.</p>
+
+      <h2 id="metadata">Metadata: what you write</h2>
+      <p>Select one photo or many. The fields show the value the selected photos share, and <strong>Mixed</strong> where they differ. Type a value and leave the field (or press Enter) to save it for every selected photo; Esc takes your typing back. In the Description box, Shift+Enter starts a new line. The note under the fields tells you how many photos a change will reach.</p>
+      <dl>
+        <dt id="core">Title, Description, Creator, Copyright, Comment</dt>
+        <dd>The five fields most photographers fill in. Description, Creator and Copyright can go into exported files (see the metadata setting in <a href="/docs/export/">Export</a>).</dd>
+        <dt id="label">Label</dt>
+        <dd>The colour label of the selection: five colours or none. It is the same label the grid shows and the keys set.</dd>
+        <dt id="iptc">IPTC</dt>
+        <dd>Closed at first. Open it for the fields of the IPTC standard in five sections: <strong>Content</strong> (headline, subject codes, scene, genre, caption writer, date created), <strong>Location</strong>, <strong>Status</strong> (job ID, instructions, credit, source, usage terms, rights URL), <strong>Creator contact</strong> (job title, e-mail, website, phone, address) and <strong>IPTC extension</strong> (people and organisations in the image, event, model age, digital source type and more). Fields that take a list, such as people in the image, take one entry per line.</dd>
+      </dl>
+      <p>Below the fields the group lists the shown photo’s file name, format (with “virtual copy” where it is one), file size, camera, lens, exposure (shutter, aperture, ISO, focal length), capture time and pixel size. <strong>Shift Capture Time…</strong> opens a dialog that corrects a camera clock that was set wrong: every selected photo moves by the same amount, or you give one photo’s correct time and the rest follow, or a photo goes back to the time in its file. Your files and their file dates are not changed.</p>
+
+      <h2 id="saved">Where it is saved</h2>
+      <ul>
+        <li><strong>In a session or catalog</strong>, the library’s database holds the value first, so it is there at once and searchable. The photo’s XMP sidecar follows, so other programs see title, description, creator, copyright and the IPTC fields (rating, label and keywords go to the same sidecar). If the sidecar cannot be written yet, for example because the drive is offline, the library keeps your value and writes the sidecar later. If another program changed the sidecar since, Rawtonic does not write over it; see <a href="/docs/import/">Import, sessions &amp; catalogs</a> for how to resolve that.</li>
+        <li><strong>Outside a session or catalog</strong>, Description, Creator, Copyright and Comment are kept with the photo’s edits and written into exports (as the description, artist and copyright fields of the file). Title and the IPTC fields need a session or catalog, and the group says so.</li>
+        <li>A Creator or Copyright you clear stays empty: for a photo a library manages, an export does not bring back the text the camera had written.</li>
+        <li>Your RAW files are never changed. Everything above lives in the library, the sidecar or the export.</li>
+      </ul>
+
+      <h2 id="exif">EXIF: what the camera wrote</h2>
+      <p>The <strong>EXIF</strong> group (closed at first) lists every field of the shown photo, in alphabetical order, with readable names for the common ones (Exposure Time, F Number, Lens Model). It reads the file’s header, so it is there as you browse, before the photo is opened. Type in <strong>Find fields</strong> to narrow the list by name or by value: “lens” shows the lens fields, “2024” shows every date in that year. The group shows data; it does not edit it. To change what an export carries, use the Metadata fields above.</p>
+      <p id="gps">When the photo has a GPS position, it is shown in decimal degrees (and the altitude). <strong>Copy</strong> puts the position on the clipboard. <strong>Show on map</strong> loads a map from openstreetmap.org, and only when you click it: OpenStreetMap then learns the position, which is why it is never loaded by itself (see <a href="/privacy/">Privacy</a>). <strong>Open in browser</strong> shows the same place on the OpenStreetMap site.</p>
+
+      <p class="when"><strong>If you come from Lightroom or Capture One:</strong> the Metadata fields and the IPTC core and extension sections are the ones you know, and the sidecar uses the same XMP fields, so another editor reads them. EXIF is read-only as in both.</p>
+    </article>
+  </div>
+</main>
+
+{{> footer}}
+</body>
+</html>

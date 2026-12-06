@@ -1,0 +1,59 @@
+<!--page {"path": "/docs/tone-curve/", "title": "Tone curve: shape the tones with points, channels and regions", "description": "Draw a curve for brightness or for one colour channel, set the regions Highlights, Lights, Darks and Shadows, and copy a curve to another photo.", "docs": {"section": "basics", "order": 25, "tool": "toneCurve", "nav": "Tone curve"}} -->
+<!doctype html>
+<html lang="en">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+
+<main id="main" class="wrap">
+  <div class="docs">
+    {{docsnav}}
+    <article class="prose">
+      <h1>Tone curve.</h1>
+      <p class="lead">The <strong>Tone curve</strong> group in Develop shows how bright each tone ends up. The horizontal axis is the tone the photo has now (dark on the left, bright on the right), the vertical axis is the tone you want. A straight diagonal changes nothing; pull it up and that part of the photo gets brighter, pull it down and it gets darker. Where it gets steeper, contrast rises.</p>
+
+      <h2 id="points">Points</h2>
+      <ul>
+        <li><strong>Add a point</strong> by clicking the curve, then drag it. The two end points stay at the corners of the plot: you can move them up and down, but not off the plot.</li>
+        <li><strong>Remove a point</strong> by double-clicking it.</li>
+        <li><strong>Hold Shift</strong> while you drag to move the point straight up and down only. <strong>Hold Alt (Option)</strong> to move it in fine steps. <strong>Alt-click</strong> (Option-click) the curve to add a point exactly on the line, so the curve does not jump under the click.</li>
+        <li><strong>Keyboard:</strong> with a point focused, the arrow keys move it by one step, <kbd>A</kbd> adds a point between it and its neighbour, and Delete removes it. To type exact numbers, select a point: its <strong>Input</strong> and <strong>Output</strong> (0 to 255) appear under the plot.</li>
+        <li>A channel holds at most 16 points. Beyond that you move or remove a point to refine the curve.</li>
+      </ul>
+      <p>Behind the curve you see the photo’s histogram, and when you move the pointer over the plot, the input and output value under it. So you can see which tones a bend of the curve will touch.</p>
+
+      <h2 id="channels">Channels</h2>
+      <p>The buttons above the plot choose which curve you edit:</p>
+      <dl>
+        <dt id="rgb">RGB</dt>
+        <dd>One curve for all three colour channels together. This is the usual one for contrast and brightness.</dd>
+        <dt id="luminance">Luminance</dt>
+        <dd>Changes the brightness of each tone only, and leaves its colour as it is. Use it when an RGB curve would shift colours or make them look more or less colourful than you want.</dd>
+        <dt id="red-green-blue">R, G, B</dt>
+        <dd>A curve for one colour channel. Lifting the blue curve in the shadows and lowering it in the highlights, for example, gives a cool-warm split without touching the photo’s white balance.</dd>
+      </dl>
+      <p>Each channel keeps its own curve, and switching the channel changes nothing in the photo.</p>
+
+      <h2 id="regions">Regions</h2>
+      <p>Under the plot are four sliders, <strong>Highlights</strong>, <strong>Lights</strong>, <strong>Darks</strong> and <strong>Shadows</strong>, each from −100 to +100. They bend the curve in one part of the tonal range without you having to place points. Three handles under the plot mark where the regions meet: the <strong>Shadow</strong>, <strong>Midtone</strong> and <strong>Highlight</strong> splits. Drag a handle, use the arrow keys, double-click it to reset, or press Enter to type a value. While the RGB channel is shown, the region curve is drawn faintly under the point curve. The regions are applied first and your points after them, so both can be used on the same photo.</p>
+
+      <h2 id="targeted">Targeted: edit on the photo</h2>
+      <p>Switch on <strong>Targeted</strong> in the group’s header, then drag up or down on the photo itself. The curve moves at the tone you point at, and the plot marks that tone, so you do not have to know where on the curve a sky or a face sits. Shift makes the drag finer, Esc switches it off. There is a second Targeted switch for the four regions.</p>
+
+      <h2 id="reset-copy">Reset, copy and paste</h2>
+      <p>Right-click the plot (or press the menu key on the keyboard) for <strong>Reset Channel</strong>, <strong>Reset All Channels</strong>, <strong>Copy Curve</strong> and <strong>Paste Curve</strong>. A copied curve pastes onto the channel you are showing, on this photo or on another one, so you can carry the red curve of one photo to the blue channel of the next. The switch in the group’s header turns the whole tone curve off and on again without losing it, and the reset in the header sets curve and regions back to neutral.</p>
+      <p>A drag is one step in History. <strong>Copy</strong> and <strong>Paste</strong> of a whole edit (see <a href="/docs/develop/#copy">Carrying an edit to other photos</a>) can include the curves and the region sliders.</p>
+
+      <h2 id="layers">In masks and layers</h2>
+      <p>A layer (see <a href="/docs/masks/">Masks &amp; layers</a>) has its own tone curve with the same points and channels, so you can bend the tones of the sky or of a face alone. The region sliders and the Targeted drag work on the whole photo only.</p>
+
+      <p class="when"><strong>If you come from Lightroom or Capture One:</strong> the point curve, the RGB and single-channel curves, the four regions with their three splits and the targeted drag are the ones you know. The Luminance curve is Capture One’s Luma curve: it moves brightness without moving colour. A tone curve from an old Lightroom process version is imported as an approximation, and the import says so.</p>
+    </article>
+  </div>
+</main>
+
+{{> footer}}
+</body>
+</html>

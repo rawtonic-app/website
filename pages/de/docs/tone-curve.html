@@ -1,0 +1,59 @@
+<!--page {"path": "/de/docs/tone-curve/", "title": "Gradationskurve: Tonwerte mit Punkten, Kanälen und Bereichen formen", "description": "Zeichne eine Kurve für die Helligkeit oder für einen Farbkanal, stelle die Bereiche Lichter, Helle Töne, Dunkle Töne und Tiefen ein und übertrage eine Kurve auf ein anderes Foto.", "docs": {"section": "basics", "order": 25, "tool": "toneCurve", "nav": "Gradationskurve"}} -->
+<!doctype html>
+<html lang="de">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+
+<main id="main" class="wrap">
+  <div class="docs">
+    {{docsnav}}
+    <article class="prose">
+      <h1>Gradationskurve.</h1>
+      <p class="lead">Die Gruppe <strong>Gradationskurve</strong> unter Entwickeln zeigt, wie hell jeder Tonwert am Ende wird. Die waagerechte Achse ist der Tonwert, den das Foto jetzt hat (links dunkel, rechts hell), die senkrechte Achse der Tonwert, den du haben willst. Eine gerade Diagonale ändert nichts. Ziehst du die Kurve nach oben, wird dieser Teil des Fotos heller, ziehst du sie nach unten, wird er dunkler. Wo die Kurve steiler wird, steigt der Kontrast.</p>
+
+      <h2 id="points">Punkte</h2>
+      <ul>
+        <li><strong>Punkt hinzufügen:</strong> auf die Kurve klicken und dann ziehen. Die beiden Endpunkte bleiben an den Ecken der Fläche: Du kannst sie nach oben und unten schieben, aber nicht aus der Fläche heraus.</li>
+        <li><strong>Punkt entfernen:</strong> doppelklicken.</li>
+        <li><strong>Umschalt halten</strong>, während du ziehst: Der Punkt bewegt sich nur senkrecht. <strong>Alt (Option) halten</strong>: Der Punkt bewegt sich in feinen Schritten. <strong>Alt-Klick</strong> (Option-Klick) auf die Kurve setzt einen Punkt genau auf die Linie, die Kurve springt dabei nicht.</li>
+        <li><strong>Tastatur:</strong> Bei einem Punkt mit Fokus bewegen die Pfeiltasten ihn um einen Schritt, <kbd>A</kbd> fügt zwischen ihm und seinem Nachbarn einen Punkt ein, Entf entfernt ihn. Für genaue Zahlen wählst du einen Punkt aus: <strong>Eingabe</strong> und <strong>Ausgabe</strong> (0 bis 255) erscheinen unter der Fläche.</li>
+        <li>Ein Kanal hat höchstens 16 Punkte. Danach verschiebst oder entfernst du einen Punkt, um die Kurve zu verfeinern.</li>
+      </ul>
+      <p>Hinter der Kurve siehst du das Histogramm des Fotos. Fährst du mit dem Zeiger über die Fläche, erscheinen Eingabe- und Ausgabewert an dieser Stelle. So siehst du, welche Tonwerte eine Biegung der Kurve trifft.</p>
+
+      <h2 id="channels">Kanäle</h2>
+      <p>Die Tasten über der Fläche wählen, welche Kurve du bearbeitest:</p>
+      <dl>
+        <dt id="rgb">RGB</dt>
+        <dd>Eine Kurve für alle drei Farbkanäle zusammen. Das ist die übliche Kurve für Kontrast und Helligkeit.</dd>
+        <dt id="luminance">Luminanz</dt>
+        <dd>Ändert nur die Helligkeit jedes Tonwerts und lässt seine Farbe, wie sie ist. Nimm sie, wenn eine RGB-Kurve Farben verschieben oder kräftiger oder blasser machen würde, als du willst.</dd>
+        <dt id="red-green-blue">R, G, B</dt>
+        <dd>Eine Kurve für einen einzelnen Farbkanal. Hebst du zum Beispiel die Blaukurve in den Tiefen und senkst sie in den Lichtern, bekommst du eine Kalt-Warm-Trennung, ohne den Weißabgleich des Fotos anzufassen.</dd>
+      </dl>
+      <p>Jeder Kanal behält seine eigene Kurve. Den Kanal zu wechseln ändert nichts am Foto.</p>
+
+      <h2 id="regions">Bereiche</h2>
+      <p>Unter der Fläche sitzen vier Regler, <strong>Lichter</strong>, <strong>Helle Töne</strong>, <strong>Dunkle Töne</strong> und <strong>Tiefen</strong>, jeweils von −100 bis +100. Sie biegen die Kurve in einem Teil des Tonwertumfangs, ohne dass du Punkte setzen musst. Drei Griffe unter der Fläche zeigen, wo die Bereiche aneinanderstoßen: die Grenzen <strong>Tiefen</strong>, <strong>Mitteltöne</strong> und <strong>Lichter</strong>. Ziehe einen Griff, nimm die Pfeiltasten, doppelklicke ihn zum Zurücksetzen oder drücke die Eingabetaste, um einen Wert zu tippen. Ist der Kanal RGB gewählt, wird die Bereichskurve blass unter der Punktkurve gezeichnet. Die Bereiche wirken zuerst und deine Punkte danach, beides lässt sich also am selben Foto nutzen.</p>
+
+      <h2 id="targeted">Gezielt: direkt am Foto einstellen</h2>
+      <p>Schalte im Kopf der Gruppe <strong>Gezielt</strong> ein und ziehe dann auf dem Foto selbst nach oben oder unten. Die Kurve bewegt sich an dem Tonwert, auf den du zeigst, und die Fläche markiert diesen Tonwert. Du musst also nicht wissen, wo auf der Kurve ein Himmel oder ein Gesicht liegt. Mit Umschalt wird das Ziehen feiner, mit Esc schaltest du es aus. Für die vier Bereiche gibt es einen zweiten Schalter Gezielt.</p>
+
+      <h2 id="reset-copy">Zurücksetzen, kopieren und einfügen</h2>
+      <p>Mit Rechtsklick auf die Fläche (oder der Menütaste der Tastatur) bekommst du <strong>Kanal zurücksetzen</strong>, <strong>Alle Kanäle zurücksetzen</strong>, <strong>Kurve kopieren</strong> und <strong>Kurve einfügen</strong>. Eine kopierte Kurve lässt sich in den gerade gezeigten Kanal einfügen, am selben Foto oder an einem anderen. So überträgst du die Rotkurve eines Fotos in den Blaukanal des nächsten. Der Schalter im Kopf der Gruppe schaltet die ganze Gradationskurve aus und wieder ein, ohne sie zu verlieren, und das Zurücksetzen im Kopf stellt Kurve und Bereiche auf neutral.</p>
+      <p>Ein Ziehen ist ein Schritt im Verlauf. Beim Kopieren und Einfügen einer ganzen Bearbeitung (siehe <a href="/de/docs/develop/#copy">Eine Bearbeitung auf andere Fotos übertragen</a>) kannst du die Kurven und die Bereichsregler mitnehmen.</p>
+
+      <h2 id="layers">In Masken und Ebenen</h2>
+      <p>Eine Ebene (siehe <a href="/de/docs/masks/">Masken und Ebenen</a>) hat eine eigene Gradationskurve mit denselben Punkten und Kanälen. So kannst du die Tonwerte nur vom Himmel oder nur von einem Gesicht biegen. Die Bereichsregler und das gezielte Ziehen gibt es nur für das ganze Foto.</p>
+
+      <p class="when"><strong>Wenn du von Lightroom oder Capture One kommst:</strong> Punktkurve, RGB- und Einzelkanal-Kurven, die vier Bereiche mit ihren drei Grenzen und das gezielte Ziehen sind dieselben wie dort. Die Luminanz-Kurve entspricht der Luma-Kurve von Capture One: Sie verschiebt die Helligkeit, nicht die Farbe. Eine Gradationskurve aus einer alten Lightroom-Prozessversion wird nur näherungsweise übernommen, und der Import sagt das.</p>
+    </article>
+  </div>
+</main>
+
+{{> footer}}
+</body>
+</html>

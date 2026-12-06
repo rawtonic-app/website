@@ -1,0 +1,55 @@
+<!--page {"path": "/docs/keywords/", "title": "Keywords: add, organise in a hierarchy, find and share", "description": "Add keywords to one photo or a whole selection, build a hierarchy such as Animals > Dogs, rename and merge keywords for the whole library, and know that other programs read them.", "docs": {"section": "library", "order": 22, "tool": "keywords", "nav": "Keywords"}} -->
+<!doctype html>
+<html lang="en">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+
+<main id="main" class="wrap">
+  <div class="docs">
+    {{docsnav}}
+    <article class="prose">
+      <h1>Keywords.</h1>
+      <p class="lead">Keywords are the words you search by years later: a place, a person, a subject, a client. Two groups in the Library’s left column handle them. <strong>Keywords</strong> adds and removes them on the photos you have selected. <strong>Keyword List</strong> shows all the keywords of the library as a tree, and lets you rename, merge, move and delete them for every photo at once.</p>
+
+      <h2 id="add">Add and remove</h2>
+      <ol>
+        <li>Select one photo or many. Without a selection the group asks you to select photos.</li>
+        <li>Type in <strong>Add keywords</strong> and press Enter. Separate several keywords with commas: <code>Italy, Venice, gondola</code> adds three. The field suggests keywords the library already has as you type, and an existing keyword keeps its spelling, so “venice” does not turn into a second “Venice”.</li>
+        <li>The chips above the field are the keywords of the selection. Click the × on a chip to take that keyword off every selected photo.</li>
+      </ol>
+      <p>With several photos selected, a keyword that only some of them have is marked with <strong>*</strong> and its tooltip says “On 3 of 5 photos”. Typing it adds it to the rest. If photos are grouped in stacks, the other photos of a chosen stack get the keyword too, as ratings and labels already do. Adding or removing is one step in History: Undo names it, for example “Undo Add Keyword ‘Dogs’”.</p>
+      <p>A keyword you type is kept as you wrote it, apart from the spaces around it. It does not change the photo’s file; the photo’s edits, its rating and its XMP sidecar are the places that change (see below).</p>
+
+      <h2 id="hierarchy">Hierarchy</h2>
+      <p>A keyword can sit under another one: <em>Dogs</em> under <em>Animals</em> under <em>Nature</em>. Photos with <em>Dogs</em> then also show when you filter the list by <em>Animals</em>. You write the path in the same field, in any of the three ways photographers know:</p>
+      <ul>
+        <li><code>Animals &gt; Dogs</code></li>
+        <li><code>Animals|Dogs</code></li>
+        <li><code>Dogs &lt; Animals</code> (the child first)</li>
+      </ul>
+      <p>A chip of a hierarchical keyword shows its parents dimmed in front of its own name. If a name holds a comma or one of these signs, put it in double quotes: <code>Places &gt; "Paris, France"</code>. The autocomplete does that for you when you pick such a keyword from its list. A keyword you stored before hierarchies existed and that contains a <code>&gt;</code> stays one keyword, until you convert it in the list (right-click it).</p>
+
+      <h2 id="list">The Keyword List</h2>
+      <p>The list belongs to a session or catalog. Each row is a keyword with the number of photos that have it, counting the photos of the keywords under it. The small arrows open and close a branch.</p>
+      <ul>
+        <li><strong>Click a keyword</strong> to show the photos that have it, or any keyword under it, in the grid. Right-click it and choose <strong>Stop Filtering by This Keyword</strong> to go back.</li>
+        <li><strong>New Keyword…</strong> with the + in the group’s header, or <strong>New Keyword Inside…</strong> in a keyword’s menu, makes a keyword before any photo has it. Type a name or a path, for example <code>Animals &gt; Cats</code>.</li>
+        <li><strong>Rename…</strong> (or double-click the keyword) changes the name or moves it to another path in the same step. If the new name already exists, the two are merged. Dragging a keyword onto another one moves it under that one; <strong>Move to Top Level</strong> brings it back.</li>
+        <li><strong>Delete Keyword…</strong> removes it from every photo; the keywords under it move up one level. <strong>Delete Unused Keywords…</strong> removes every keyword that no photo has.</li>
+      </ul>
+      <p>Each of these asks first and says how many photos it will change. They are saved on every photo, are one step of Undo, and are journaled, so if Rawtonic is closed half way, it offers to finish the change at the next start.</p>
+
+      <h2 id="saved">Where keywords are saved</h2>
+      <p>The library keeps the keywords first, so they are searchable at once. The photo’s <strong>XMP sidecar</strong> follows (Settings → General, XMP Metadata Sync, on by default): each level of a hierarchical keyword goes into the flat keyword list, and the whole path into the hierarchical one, which is how other editors read and write them. When you bring photos in, the keywords in their sidecars are read (see <a href="/docs/import/">Import, sessions &amp; catalogs</a>), and an import can add keywords of its own from a metadata preset. Your RAW files are never changed.</p>
+
+      <p class="when"><strong>If you come from Lightroom or Capture One:</strong> hierarchical keywords are written in the form both read, and you can type a path the way you did there (<code>Animals &gt; Dogs</code> or <code>Animals|Dogs</code>). Keywords that Lightroom or Capture One wrote into a sidecar arrive with their hierarchy; to bring in a whole catalog, see <a href="/docs/from-other-editors/">From Lightroom or Capture One</a>.</p>
+    </article>
+  </div>
+</main>
+
+{{> footer}}
+</body>
+</html>
