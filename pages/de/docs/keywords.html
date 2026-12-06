@@ -1,0 +1,55 @@
+<!--page {"path": "/de/docs/keywords/", "title": "Stichwörter: vergeben, in einer Hierarchie ordnen, finden und weitergeben", "description": "Gib einem Foto oder einer ganzen Auswahl Stichwörter, baue eine Hierarchie wie Tiere > Hunde, benenne Stichwörter für die ganze Bibliothek um oder führe sie zusammen, und wisse, dass andere Programme sie lesen.", "docs": {"section": "library", "order": 22, "tool": "keywords", "nav": "Stichwörter"}} -->
+<!doctype html>
+<html lang="de">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+
+<main id="main" class="wrap">
+  <div class="docs">
+    {{docsnav}}
+    <article class="prose">
+      <h1>Stichwörter.</h1>
+      <p class="lead">Mit Stichwörtern findest du Fotos noch Jahre später: ein Ort, eine Person, ein Motiv, ein Kunde. Zwei Gruppen in der linken Spalte der Bibliothek kümmern sich darum. <strong>Stichwörter</strong> vergibt und entfernt sie an den gewählten Fotos. Die <strong>Stichwortliste</strong> zeigt alle Stichwörter der Bibliothek als Baum und lässt dich sie für alle Fotos auf einmal umbenennen, zusammenführen, verschieben und löschen.</p>
+
+      <h2 id="add">Vergeben und entfernen</h2>
+      <ol>
+        <li>Wähle ein Foto oder mehrere. Ohne Auswahl bittet dich die Gruppe, Fotos zu wählen.</li>
+        <li>Tippe bei <strong>Stichwörter hinzufügen</strong> und drücke die Eingabetaste. Mehrere Stichwörter trennst du mit Kommas: <code>Italien, Venedig, Gondel</code> vergibt drei. Beim Tippen schlägt das Feld Stichwörter vor, die die Bibliothek schon hat, und ein vorhandenes Stichwort behält seine Schreibweise, aus „venedig“ wird also kein zweites „Venedig“.</li>
+        <li>Die Schilder über dem Feld sind die Stichwörter der Auswahl. Mit dem × auf einem Schild nimmst du dieses Stichwort von allen gewählten Fotos.</li>
+      </ol>
+      <p>Sind mehrere Fotos gewählt, trägt ein Stichwort, das nur einige von ihnen haben, ein <strong>*</strong>, und sein Hinweis sagt „Auf 3 von 5 Fotos“. Tippst du es, bekommen es auch die übrigen. Sind Fotos zu Stapeln gruppiert, bekommen auch die anderen Fotos eines gewählten Stapels das Stichwort, so wie schon bei Bewertungen und Markierungen. Vergeben oder Entfernen ist ein Schritt im Verlauf: Rückgängig nennt ihn, zum Beispiel: Stichwort „Hunde“ hinzufügen.</p>
+      <p>Ein Stichwort, das du tippst, bleibt so, wie du es geschrieben hast, bis auf die Leerzeichen am Rand. Die Fotodatei selbst ändert sich dabei nicht; geändert werden die Bearbeitungen des Fotos, seine Bewertung und seine XMP-Begleitdatei (siehe unten).</p>
+
+      <h2 id="hierarchy">Hierarchie</h2>
+      <p>Ein Stichwort kann unter einem anderen stehen: <em>Hunde</em> unter <em>Tiere</em> unter <em>Natur</em>. Fotos mit <em>Hunde</em> erscheinen dann auch, wenn du die Liste nach <em>Tiere</em> filterst. Den Pfad schreibst du im selben Feld, auf einem der drei Wege, die Fotografen kennen:</p>
+      <ul>
+        <li><code>Tiere &gt; Hunde</code></li>
+        <li><code>Tiere|Hunde</code></li>
+        <li><code>Hunde &lt; Tiere</code> (zuerst das Kind)</li>
+      </ul>
+      <p>Auf einem Schild eines hierarchischen Stichworts stehen die Oberbegriffe blass vor seinem eigenen Namen. Enthält ein Name ein Komma oder eines dieser Zeichen, setze ihn in doppelte Anführungszeichen: <code>Orte &gt; "Paris, Frankreich"</code>. Die Vorschlagsliste macht das für dich, wenn du so ein Stichwort aus ihr wählst. Ein Stichwort aus der Zeit vor den Hierarchien, das ein <code>&gt;</code> enthält, bleibt ein einzelnes Stichwort, bis du es in der Liste umwandelst (Rechtsklick).</p>
+
+      <h2 id="list">Die Stichwortliste</h2>
+      <p>Die Liste gehört zu einer Session oder einem Katalog. Jede Zeile ist ein Stichwort mit der Zahl der Fotos, die es haben, inklusive der Fotos der Stichwörter darunter. Mit den kleinen Pfeilen klappst du einen Zweig auf und zu.</p>
+      <ul>
+        <li><strong>Klick auf ein Stichwort</strong> zeigt im Raster die Fotos, die es oder ein Stichwort darunter haben. Mit Rechtsklick und <strong>Nicht mehr nach diesem Stichwort filtern</strong> kehrst du zurück.</li>
+        <li><strong>Neues Stichwort …</strong> mit dem + im Kopf der Gruppe oder <strong>Neues Stichwort in „…“ …</strong> im Menü eines Stichworts legt ein Stichwort an, bevor ein Foto es hat. Tippe einen Namen oder einen Pfad, zum Beispiel <code>Tiere &gt; Katzen</code>.</li>
+        <li><strong>Umbenennen …</strong> (oder Doppelklick auf das Stichwort) ändert den Namen oder verschiebt es im selben Schritt auf einen anderen Pfad. Gibt es den neuen Namen schon, werden beide zusammengeführt. Ziehst du ein Stichwort auf ein anderes, rutscht es darunter; <strong>Auf oberste Ebene verschieben</strong> holt es zurück.</li>
+        <li><strong>Stichwort löschen …</strong> entfernt es von allen Fotos; die Stichwörter darunter rücken eine Ebene höher. <strong>Unbenutzte Stichwörter löschen …</strong> entfernt jedes Stichwort, das kein Foto hat.</li>
+      </ul>
+      <p>Jede dieser Aktionen fragt vorher nach und sagt, wie viele Fotos sie ändert. Sie werden an jedem Foto gespeichert, sind ein Schritt beim Rückgängigmachen und werden protokolliert: Wird Rawtonic mittendrin beendet, bietet es beim nächsten Start an, die Änderung zu Ende zu führen.</p>
+
+      <h2 id="saved">Wo Stichwörter gespeichert werden</h2>
+      <p>Die Bibliothek hält die Stichwörter zuerst, sie sind also sofort durchsuchbar. Die <strong>XMP-Begleitdatei</strong> des Fotos folgt (Einstellungen → Allgemein, XMP-Metadaten-Sync, standardmäßig an): Jede Ebene eines hierarchischen Stichworts kommt in die flache Stichwortliste, der ganze Pfad in die hierarchische, und so lesen und schreiben andere Programme sie. Beim Import werden die Stichwörter in den Begleitdateien gelesen (siehe <a href="/de/docs/import/">Import, Sessions &amp; Kataloge</a>), und ein Import kann mit einer Metadaten-Vorgabe eigene Stichwörter ergänzen. Deine RAW-Dateien werden nie verändert.</p>
+
+      <p class="when"><strong>Wenn du von Lightroom oder Capture One kommst:</strong> Hierarchische Stichwörter werden in der Form geschrieben, die beide lesen, und einen Pfad tippst du wie dort (<code>Tiere &gt; Hunde</code> oder <code>Tiere|Hunde</code>). Stichwörter, die Lightroom oder Capture One in eine Begleitdatei geschrieben haben, kommen mit ihrer Hierarchie an; einen ganzen Katalog holst du mit <a href="/de/docs/from-other-editors/">Von Lightroom oder Capture One</a>.</p>
+    </article>
+  </div>
+</main>
+
+{{> footer}}
+</body>
+</html>

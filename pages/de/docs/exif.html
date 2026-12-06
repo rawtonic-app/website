@@ -1,0 +1,48 @@
+<!--page {"path": "/de/docs/exif/", "title": "Metadaten und EXIF: Titel, Copyright, IPTC, Kameradaten und Aufnahmeort", "description": "Trage Titel, Urheber, Copyright und IPTC-Felder für eine ganze Auswahl ein, sieh nach, was die Kamera aufgezeichnet hat, und wisse, wo jeder Wert gespeichert wird.", "docs": {"section": "library", "order": 24, "tool": "exif", "nav": "Metadaten & EXIF"}} -->
+<!doctype html>
+<html lang="de">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+
+<main id="main" class="wrap">
+  <div class="docs">
+    {{docsnav}}
+    <article class="prose">
+      <h1>Metadaten und EXIF.</h1>
+      <p class="lead">Zwei Gruppen in der linken Spalte der Bibliothek zeigen, was ein Foto über sich selbst sagt. <strong>Metadaten</strong> sind das, was du schreibst: Titel, Beschreibung, Urheber, Copyright, ein Kommentar und die IPTC-Felder, die Agenturen verlangen. <strong>EXIF</strong> ist das, was die Kamera geschrieben hat: jedes Feld der Datei, lesbar und durchsuchbar, und auf Wunsch der Aufnahmeort auf einer Karte.</p>
+
+      <h2 id="metadata">Metadaten: was du schreibst</h2>
+      <p>Wähle ein Foto oder mehrere. Die Felder zeigen den Wert, den die gewählten Fotos gemeinsam haben, und <strong>Gemischt</strong>, wo sie sich unterscheiden. Tippe einen Wert und verlasse das Feld (oder drücke die Eingabetaste): Er wird für alle gewählten Fotos gespeichert. Mit Esc nimmst du deine Eingabe zurück. In der Beschreibung beginnt Umschalt+Eingabe eine neue Zeile. Der Hinweis unter den Feldern sagt dir, wie viele Fotos eine Änderung erreicht.</p>
+      <dl>
+        <dt id="core">Titel, Beschreibung, Urheber, Copyright, Kommentar</dt>
+        <dd>Die fünf Felder, die die meisten Fotografen ausfüllen. Beschreibung, Urheber und Copyright können in exportierte Dateien übernommen werden (siehe die Metadaten-Einstellung unter <a href="/de/docs/export/">Export</a>).</dd>
+        <dt id="label">Farbe</dt>
+        <dd>Die Farbmarkierung der Auswahl: fünf Farben oder keine. Es ist dieselbe Markierung, die das Raster zeigt und die Tasten setzen.</dd>
+        <dt id="iptc">IPTC</dt>
+        <dd>Zunächst eingeklappt. Öffne sie für die Felder des IPTC-Standards in fünf Abschnitten: <strong>Inhalt</strong> (Überschrift, Themen-Codes, Szene, Genre, Verfasser der Bildunterschrift, Erstellungsdatum), <strong>Ort</strong>, <strong>Status</strong> (Auftragskennung, Anweisungen, Bildnachweis, Quelle, Nutzungsbedingungen, Rechte-URL), <strong>Kontakt des Urhebers</strong> (Position, E-Mail, Website, Telefon, Adresse) und <strong>IPTC-Erweiterung</strong> (abgebildete Personen und Organisationen, Ereignis, Modellalter, Digitaler Quellentyp und mehr). Felder, die eine Liste aufnehmen, etwa die abgebildeten Personen, bekommen einen Eintrag pro Zeile.</dd>
+      </dl>
+      <p>Unter den Feldern stehen Dateiname, Format (mit „virtuelle Kopie“, wo es eine ist), Dateigröße, Kamera, Objektiv, Belichtung (Verschlusszeit, Blende, ISO, Brennweite), Aufnahmezeit und Größe in Pixeln des gezeigten Fotos. <strong>Aufnahmezeit verschieben…</strong> öffnet einen Dialog, der eine falsch gestellte Kamerauhr korrigiert: Alle gewählten Fotos rücken um denselben Betrag, oder du gibst die richtige Zeit eines Fotos an und die übrigen folgen, oder ein Foto geht auf die Zeit in seiner Datei zurück. Deine Dateien und ihre Dateidaten bleiben unverändert.</p>
+
+      <h2 id="saved">Wo es gespeichert wird</h2>
+      <ul>
+        <li><strong>In einer Session oder einem Katalog</strong> hält zuerst die Datenbank der Bibliothek den Wert, er ist also sofort da und durchsuchbar. Die XMP-Begleitdatei des Fotos folgt, damit andere Programme Titel, Beschreibung, Urheber, Copyright und die IPTC-Felder sehen (Bewertung, Farbmarkierung und Stichwörter gehen in dieselbe Begleitdatei). Lässt sich die Begleitdatei noch nicht schreiben, zum Beispiel weil das Laufwerk nicht verbunden ist, behält die Bibliothek deinen Wert und schreibt die Datei später. Hat ein anderes Programm die Begleitdatei seither geändert, schreibt Rawtonic nicht darüber; wie du das auflöst, steht unter <a href="/de/docs/import/">Import, Sessions &amp; Kataloge</a>.</li>
+        <li><strong>Außerhalb einer Session oder eines Katalogs</strong> werden Beschreibung, Urheber, Copyright und Kommentar mit den Bearbeitungen des Fotos gespeichert und in Exporte geschrieben (als Beschreibung, Urheber und Copyright der Datei). Titel und IPTC-Felder brauchen eine Session oder einen Katalog, und die Gruppe sagt das.</li>
+        <li>Ein Urheber oder Copyright, das du löschst, bleibt leer: Bei einem Foto, das eine Bibliothek verwaltet, bringt ein Export den Text der Kamera nicht zurück.</li>
+        <li>Deine RAW-Dateien werden nie verändert. Alles oben liegt in der Bibliothek, in der Begleitdatei oder im Export.</li>
+      </ul>
+
+      <h2 id="exif">EXIF: was die Kamera geschrieben hat</h2>
+      <p>Die Gruppe <strong>EXIF</strong> (zunächst eingeklappt) listet jedes Feld des gezeigten Fotos in alphabetischer Reihenfolge, für die gängigen mit lesbaren Namen (Belichtungszeit, Blende, Objektivmodell). Sie liest den Kopf der Datei und ist deshalb schon beim Blättern da, bevor das Foto geöffnet ist. Tippe bei <strong>Felder suchen</strong>, um die Liste nach Name oder Wert einzugrenzen: „Objektiv“ zeigt die Objektivfelder, „2024“ jedes Datum aus diesem Jahr. Die Gruppe zeigt Daten an und ändert sie nicht. Was ein Export mitnimmt, änderst du mit den Metadatenfeldern darüber.</p>
+      <p id="gps">Hat das Foto eine GPS-Position, steht sie in Dezimalgrad da (mit der Höhe). <strong>Kopieren</strong> legt die Position in die Zwischenablage. <strong>Auf Karte zeigen</strong> lädt eine Karte von openstreetmap.org, und zwar nur, wenn du darauf klickst: OpenStreetMap erfährt dann die Position, deshalb wird sie nie von selbst geladen (siehe <a href="/de/privacy/">Datenschutz</a>). <strong>Im Browser öffnen</strong> zeigt denselben Ort auf der Seite von OpenStreetMap.</p>
+
+      <p class="when"><strong>Wenn du von Lightroom oder Capture One kommst:</strong> Die Metadatenfelder und die IPTC-Abschnitte Kern und Erweiterung sind dieselben wie dort, und die Begleitdatei nutzt dieselben XMP-Felder, andere Programme lesen sie also. EXIF ist wie in beiden nur lesbar.</p>
+    </article>
+  </div>
+</main>
+
+{{> footer}}
+</body>
+</html>
