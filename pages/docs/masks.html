@@ -63,6 +63,7 @@
 
       <h2 id="memory">On computers with little memory</h2>
       <p>AI selections need a lot of memory for a large photo. On a computer with 16 GB or less, Rawtonic starts one only when there is room for it: until then its layer says “waiting for memory…”, and it is computed by itself once memory is free (closing other programs or switching to a single photo view helps). On Windows and Linux computers that run AI on the processor, a Subject or Background selection that would not fit runs in a slower mode that needs less memory, and its layer says so. In our test with a 50-megapixel RAW on a 14 GB Windows laptop, Subject selections stayed within Rawtonic’s memory limit in 11 of 11 runs; other computers and photos are not measured yet.</p>
+      <p>The Subject, Sky and Object models leave memory a minute after you leave Layers &amp; masks. Masks already made still answer at once; the next new mask first loads its model again, which takes a few seconds. On computers with up to 16 GB that run Subject on the processor, opening the masking tools can start downloading the memory-saving upgrade of the model; you can keep masking with the installed model meanwhile.</p>
 
       <p class="when"><strong>If you come from Lightroom:</strong> layers are Lightroom’s masks, with the same kinds and Add, Subtract and Intersect. <strong>From Capture One:</strong> a layer is a Capture One layer, with its mask built from parts; Capture One’s layers with gradients come over in imports as editable gradients, brush strokes as fixed masks.</p>
     </article>
