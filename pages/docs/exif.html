@@ -31,7 +31,7 @@
       <ul>
         <li><strong>In a session or catalog</strong>, the library’s database holds the value first, so it is there at once and searchable. The photo’s XMP sidecar follows, so other programs see title, description, creator, copyright and the IPTC fields (rating, label and keywords go to the same sidecar). If the sidecar cannot be written yet, for example because the drive is offline, the library keeps your value and writes the sidecar later. If another program changed the sidecar since, Rawtonic does not write over it; see <a href="/docs/import/">Import, sessions &amp; catalogs</a> for how to resolve that.</li>
         <li><strong>Outside a session or catalog</strong>, Description, Creator, Copyright and Comment are kept with the photo’s edits and written into exports (as the description, artist and copyright fields of the file). Title and the IPTC fields need a session or catalog, and the group says so.</li>
-        <li>A Creator or Copyright you clear stays empty: for a photo a library manages, an export does not bring back the text the camera had written.</li>
+        <li>A Creator or Copyright you clear stays empty: for a photo a library manages, an export does not bring back the text the camera had written, neither in the file nor in the creator and copyright tokens of file names. Text you type always wins, and a change to the Artist or Copyright field in the EXIF group of a library photo is saved to the library too.</li>
         <li>Your RAW files are never changed. Everything above lives in the library, the sidecar or the export.</li>
       </ul>
 
