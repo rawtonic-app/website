@@ -88,7 +88,7 @@
       "items": [
         {
           "title": "Tones that behave as you expect.",
-          "text": "Raised Shadows no longer turns a darkened photo grey: with Exposure lowered, the shadows lift less, as in other editors. Clarity and Dehaze raised together now deepen the darker tones instead of washing them out. Both apply to new edits; your saved edits keep their look."
+          "text": "Raised Shadows no longer turns a darkened photo grey: with Exposure lowered, the shadows lift less, as in other editors. Clarity and Dehaze raised together on a RAW photo now deepen the darker tones instead of washing them out. Both apply to new edits; your saved edits keep their look."
         },
         {
           "title": "Quicker crop and import.",
@@ -106,7 +106,7 @@
       "items": [
         {
           "title": "Töne, die sich verhalten wie erwartet.",
-          "text": "Angehobene Tiefen machen ein abgedunkeltes Foto nicht mehr grau: Bei abgesenkter Belichtung heben sich die Tiefen weniger, wie in anderen Programmen. Klarheit und Dunst entfernen zusammen vertiefen jetzt die dunkleren Töne, statt sie auszuwaschen. Beides gilt für neue Bearbeitungen; gespeicherte Bearbeitungen sehen aus wie bisher."
+          "text": "Angehobene Tiefen machen ein abgedunkeltes Foto nicht mehr grau: Bei abgesenkter Belichtung heben sich die Tiefen weniger, wie in anderen Programmen. Klarheit und Dunst entfernen zusammen vertiefen bei RAW-Fotos jetzt die dunkleren Töne, statt sie auszuwaschen. Beides gilt für neue Bearbeitungen; gespeicherte Bearbeitungen sehen aus wie bisher."
         },
         {
           "title": "Schneller zuschneiden und importieren.",
