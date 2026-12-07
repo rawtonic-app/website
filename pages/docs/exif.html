@@ -15,6 +15,7 @@
       <p class="lead">Two groups in the Library’s left column deal with what a photo says about itself. <strong>Metadata</strong> is what you write: title, description, creator, copyright, a comment and the IPTC fields agencies ask for. <strong>EXIF</strong> is what the camera wrote: every field in the file, readable and searchable, with the position on a map if you ask for one.</p>
 
       <h2 id="metadata">Metadata: what you write</h2>
+      {{shot "library-metadata" "Metadata group with title, creator and copyright filled in, the colour label and the file details below"}}
       <p>Select one photo or many. The fields show the value the selected photos share, and <strong>Mixed</strong> where they differ. Type a value and leave the field (or press Enter) to save it for every selected photo; Esc takes your typing back. In the Description box, Shift+Enter starts a new line. The note under the fields tells you how many photos a change will reach.</p>
       <dl>
         <dt id="core">Title, Description, Creator, Copyright, Comment</dt>
@@ -35,6 +36,7 @@
       </ul>
 
       <h2 id="exif">EXIF: what the camera wrote</h2>
+      {{shot "library-exif" "EXIF group: a search field above the camera’s fields, such as aperture, colour space and exposure time"}}
       <p>The <strong>EXIF</strong> group (closed at first) lists every field of the shown photo, in alphabetical order, with readable names for the common ones (Exposure Time, F Number, Lens Model). It reads the file’s header, so it is there as you browse, before the photo is opened. Type in <strong>Find fields</strong> to narrow the list by name or by value: “lens” shows the lens fields, “2024” shows every date in that year. The group shows data; it does not edit it. To change what an export carries, use the Metadata fields above.</p>
       <p id="gps">When the photo has a GPS position, it is shown in decimal degrees (and the altitude). <strong>Copy</strong> puts the position on the clipboard. <strong>Show on map</strong> loads a map from openstreetmap.org, and only when you click it: OpenStreetMap then learns the position, which is why it is never loaded by itself (see <a href="/privacy/">Privacy</a>). <strong>Open in browser</strong> shows the same place on the OpenStreetMap site.</p>
 
