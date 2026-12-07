@@ -322,8 +322,11 @@ for (const lang of LANGS) {
     if (!DOC_SECTIONS.includes(d.section)) throw new Error(`${file}: docs.section must be one of ${DOC_SECTIONS.join(', ')}`);
     if (typeof d.tool !== 'string' || !/^[a-zA-Z][\w.-]*$/.test(d.tool)) throw new Error(`${file}: docs.tool must be the app's tool key`);
     if (typeof d.nav !== 'string' || !Number.isFinite(d.order)) throw new Error(`${file}: docs needs nav (short title) and order (number)`);
-    if (tools.has(d.tool)) throw new Error(`${file}: docs.tool ${d.tool} is already ${tools.get(d.tool)}`);
-    tools.set(d.tool, file);
+    for (const k of [d.tool, ...(d.also ?? [])]) {
+      if (typeof k !== "string" || !/^[a-zA-Z][\w.-]*$/.test(k)) throw new Error(`${file}: docs.also must list tool keys`);
+      if (tools.has(k)) throw new Error(`${file}: docs tool ${k} is already ${tools.get(k)}`);
+      tools.set(k, file);
+    }
   }
 }
 const bySection = (lang, section) => docs[lang].filter((d) => d.page.docs.section === section)
