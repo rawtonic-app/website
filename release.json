@@ -82,39 +82,39 @@
     }
   ],
   "whatsNew": {
-    "version": "0.1.0-alpha.27",
+    "version": "0.1.0-beta.1",
     "en": {
-      "summary": "Shadows and Clarity with Dehaze that look closer to what you know, a double click that applies the crop, faster card thumbnails for more cameras, and a gentler use of memory.",
+      "summary": "The first beta: Rawtonic is now meant for everyday work, with the gaps we know of named in the release notes. Healing spots that follow a later straighten, built-in looks that work with black and white and colour grading, and AI model downloads you can cancel.",
       "items": [
         {
-          "title": "Tones that behave as you expect.",
-          "text": "Raised Shadows no longer turns a darkened photo grey: with Exposure lowered, the shadows lift less, as in other editors. Clarity and Dehaze raised together on a RAW photo now deepen the darker tones instead of washing them out. Both apply to new edits; your saved edits keep their look."
+          "title": "Spots stay on the dust.",
+          "text": "Healing and cloning spots now stay on their dust when you straighten, turn or flip the photo afterwards, also with pasted, synced and preset settings, as masks already did."
         },
         {
-          "title": "Quicker crop and import.",
-          "text": "Double-click inside the crop frame to apply the crop, like pressing Enter. Import thumbnails of Canon CR3, Panasonic RW2 and Olympus/OM System ORF files read only a small part of each file from the memory card. A creator or copyright you clear in the Library stays cleared in your exports."
+          "title": "Looks that work with the rest.",
+          "text": "Colour grading and the vignette now show with a built-in look at full amount, and a look on a black-and-white photo tints the grey instead of bringing the colour back. Your saved edits keep their look."
         },
         {
-          "title": "Easier on your computer.",
-          "text": "Before a long AI Denoise at Full quality, Develop tells you when your computer lacks the free memory for it. The masking models leave memory a minute after you close the masks, and on Windows and Linux an export steps back while an AI selection you asked for is computed. On Linux, Rawtonic works again when it has to fall back to OpenGL graphics."
+          "title": "Calmer AI tools.",
+          "text": "AI model downloads can be cancelled and say in plain words when they fail. A failed AI mask leaves no empty layer behind, and the first AI Denoise at Full quality runs on your graphics card instead of the processor. The import list loads faster, and a synced film roll can be levelled frame by frame in one step."
         }
       ],
       "note": "To update, click Install update in the update notice or replace the app as usual. Your saved edits keep their look."
     },
     "de": {
-      "summary": "Tiefen sowie Klarheit mit Dunst entfernen, die näher an dem liegen, was du kennst, ein Doppelklick, der den Zuschnitt übernimmt, schnellere Karten-Vorschauen für mehr Kameras und ein sparsamerer Umgang mit Speicher.",
+      "summary": "Die erste Beta: Rawtonic ist jetzt für die tägliche Arbeit gedacht, die bekannten Lücken stehen in den Versionshinweisen. Reparaturstellen, die einem späteren Ausrichten folgen, eingebaute Looks, die mit Schwarzweiß und Color Grading zusammenarbeiten, und KI-Modell-Downloads, die du abbrechen kannst.",
       "items": [
         {
-          "title": "Töne, die sich verhalten wie erwartet.",
-          "text": "Angehobene Tiefen machen ein abgedunkeltes Foto nicht mehr grau: Bei abgesenkter Belichtung heben sich die Tiefen weniger, wie in anderen Programmen. Klarheit und Dunst entfernen zusammen vertiefen bei RAW-Fotos jetzt die dunkleren Töne, statt sie auszuwaschen. Beides gilt für neue Bearbeitungen; gespeicherte Bearbeitungen sehen aus wie bisher."
+          "title": "Reparaturstellen bleiben auf dem Staub.",
+          "text": "Reparieren- und Klonen-Stellen bleiben jetzt auf ihrem Staub, wenn du das Foto danach ausrichtest, drehst oder spiegelst, auch mit eingefügten, synchronisierten und Vorgaben-Einstellungen, wie es Masken schon taten."
         },
         {
-          "title": "Schneller zuschneiden und importieren.",
-          "text": "Ein Doppelklick in den Zuschnittrahmen übernimmt den Zuschnitt, wie die Eingabetaste. Import-Vorschauen von Canon-CR3-, Panasonic-RW2- und Olympus/OM-System-ORF-Dateien lesen nur noch einen kleinen Teil jeder Datei von der Speicherkarte. Ein Urheber oder Copyright, das du in der Bibliothek leerst, bleibt auch in deinen Exporten leer."
+          "title": "Looks, die mit dem Rest zusammenarbeiten.",
+          "text": "Color Grading und die Vignettierung wirken jetzt auch bei einem eingebauten Look in voller Stärke, und ein Look auf einem Schwarzweißfoto tönt das Grau, statt die Farbe zurückzuholen. Gespeicherte Bearbeitungen sehen aus wie bisher."
         },
         {
-          "title": "Schonender für deinen Rechner.",
-          "text": "Vor einem langen KI-Entrauschen in voller Qualität sagt dir Entwickeln, wenn dein Rechner dafür zu wenig freien Speicher hat. Die Maskenmodelle verlassen den Speicher eine Minute nach dem Schließen der Masken, und unter Windows und Linux tritt ein Export zurück, solange eine KI-Auswahl rechnet, die du angefordert hast. Unter Linux läuft Rawtonic wieder, wenn es auf OpenGL-Grafik ausweichen muss."
+          "title": "Ruhigere KI-Werkzeuge.",
+          "text": "KI-Modell-Downloads lassen sich abbrechen und sagen in einfachen Worten, wenn sie scheitern. Eine fehlgeschlagene KI-Maske hinterlässt keine leere Ebene, und das erste KI-Entrauschen in voller Qualität rechnet auf deiner Grafikkarte statt auf dem Prozessor. Die Importliste lädt schneller, und eine synchronisierte Filmrolle lässt sich in einem Schritt Bild für Bild angleichen."
         }
       ],
       "note": "Zum Aktualisieren klickst du im Update-Hinweis auf „Update installieren“ oder ersetzt die App wie gewohnt. Gespeicherte Bearbeitungen sehen aus wie bisher."
