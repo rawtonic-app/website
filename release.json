@@ -1,64 +1,64 @@
 {
   "_comment": "The one place for release facts. scripts/release.sh (app repository, stage site) writes version, date, tag and the files from the release's assets; whatsNew (the home page's 'New in' block, en and de) is written with the release's CHANGELOG section. Then `node scripts/build.mjs --strict`. TBD values, a whatsNew of another version and stale version text are refused by --strict and therefore by scripts/deploy.sh.",
-  "version": "0.1.0-alpha.27",
-  "date": "2026-12-07",
-  "dateText": "7 December 2026",
-  "tag": "v0.1.0-alpha.27",
+  "version": "0.1.0-beta.1",
+  "date": "2026-12-09",
+  "dateText": "9 December 2026",
+  "tag": "v0.1.0-beta.1",
   "mac": {
-    "file": "Rawtonic_0.1.0-alpha.27_aarch64.dmg",
+    "file": "Rawtonic_0.1.0-beta.1_aarch64.dmg",
     "size": "44 MiB",
-    "sha256": "f2673c8f09e629f9c802dabdde02b11e29c414dc2d894759a752039892cb8a10"
+    "sha256": "c9e8e868b392c1dd23c9813cb620a48e6e79fdabdbeecf56897d50c92d100a96"
   },
   "macIntel": {
-    "file": "Rawtonic_0.1.0-alpha.27_x86_64.dmg",
+    "file": "Rawtonic_0.1.0-beta.1_x86_64.dmg",
     "size": "51 MiB",
-    "sha256": "b254968ebbea07aad8aa507ee5a0d4170d5f5aa269f9e488bd438efde499f87a"
+    "sha256": "131934371212cf4f4f98522f094c6bb5cb1985902fae57da0bd0f26a8eb95f2d"
   },
   "linux": {
-    "file": "Rawtonic_0.1.0-alpha.27_amd64.AppImage",
+    "file": "Rawtonic_0.1.0-beta.1_amd64.AppImage",
     "size": "135 MiB",
-    "sha256": "3c041448ee386a60187c856fe109148cb0078a427fdd1b592936b98e73d16af3"
+    "sha256": "501ef0d40514178e9bc25643f7d0d2feff55ac11e542aecd5bd77974b0a4a9d3"
   },
   "windows": {
-    "file": "Rawtonic_0.1.0-alpha.27_x64.msi",
+    "file": "Rawtonic_0.1.0-beta.1_x64.msi",
     "size": "58 MiB",
-    "sha256": "29f6405a7bd642ffac8ea2592029c8ef9d266b1363ed55aa1952b31672c5acdd"
+    "sha256": "ecdd96f4253b6db3323dc498250048f43c1a7df5a8e73eb76c8a857d3374c8f7"
   },
   "otherAssets": [
     {
-      "file": "Rawtonic_0.1.0-alpha.27_aarch64.app.tar.gz",
+      "file": "Rawtonic_0.1.0-beta.1_aarch64.app.tar.gz",
       "size": "44 MiB",
-      "sha256": "1f034f138c78c07dd6dce379bafb992dc6bed9338e24f4a17f98addb99a900c0"
+      "sha256": "7cf100066b0d5ecb7548a56e2276888f2d6b46c8be7b5c77764df77a719cf9a7"
     },
     {
-      "file": "Rawtonic_0.1.0-alpha.27_amd64.AppImage.zsync",
+      "file": "Rawtonic_0.1.0-beta.1_amd64.AppImage.zsync",
       "size": "0 MiB",
-      "sha256": "c340a1bd84ccfd3b6af40ce50c930bb15d07e9331efdaea008c2999b777f9baa"
+      "sha256": "51c3d200a8a27a0fd543ad2d43a08ba349ec5f5a0ba2c840bb890d3e677fd285"
     },
     {
-      "file": "Rawtonic_0.1.0-alpha.27_x64-portable.zip",
+      "file": "Rawtonic_0.1.0-beta.1_x64-portable.zip",
       "size": "60 MiB",
-      "sha256": "a446768c6fe70ea0b7e6fa6cd22caffed5db375977750a90b3884f586e4f07af"
+      "sha256": "93593c9dc99bde1a63bbdb778df601c0b6251584cfb8ac5e9cd5b012f6424815"
     },
     {
-      "file": "Rawtonic_0.1.0-alpha.27_x64-setup.exe",
+      "file": "Rawtonic_0.1.0-beta.1_x64-setup.exe",
       "size": "41 MiB",
-      "sha256": "0ef06b3edee0b67445c97f80a6cb38ca41553d284dce6f80b1a2cb6e8ff0446d"
+      "sha256": "4a144c1bb2a534971f0ba351b7db6d9f46925d1f845d20878d85a0f2abef3ed7"
     },
     {
-      "file": "Rawtonic_0.1.0-alpha.27_x86_64.app.tar.gz",
+      "file": "Rawtonic_0.1.0-beta.1_x86_64.app.tar.gz",
       "size": "51 MiB",
-      "sha256": "6e83bae0d3b0810713f176f0c8a04d9b7d0cbd2537c87d854bb1aa46a853b4ee"
+      "sha256": "7af49a4725246565f7af17f560d42e136358657d7cd7f564f842bfea737e442a"
     },
     {
       "file": "SHA256SUMS-windows.txt",
       "size": "0 MiB",
-      "sha256": "ea1ba3c2a4934d94c0cbfc7814a8b9ebcdeda60e8a0c7172c144afc07aacedf8"
+      "sha256": "29ebba1d90cd3a2afa407fc3c1cfb6857c217e7acdd7ec03501b6bed4941fe27"
     },
     {
       "file": "latest.json",
       "size": "0 MiB",
-      "sha256": "bf1eea677502b10e8619061bdd68d23a8f5bd1d5a6328e4abe89838451af1605"
+      "sha256": "1d74a7857486cc966e6e8bb6b6c59af812a743123db9e34868c6efc6cf9407ec"
     },
     {
       "file": "libgphoto2-2.5.34.tar.bz2",
@@ -78,7 +78,7 @@
     {
       "file": "SHA256SUMS.txt",
       "size": "0 MiB",
-      "sha256": "02d32988b2f5041560a073cda112ab559fcc87992092b186ed3d299b606f7a3a"
+      "sha256": "351862ae5b6d432550fe6a8cbd262d25f13fe88163a316450e9ae4da918209ca"
     }
   ],
   "whatsNew": {
