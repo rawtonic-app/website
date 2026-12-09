@@ -150,13 +150,13 @@ const sentences = (s, n) => s.split(/(?<=[.!?])\s+(?=[A-Z*])/).slice(0, n).join(
 function releaseHistory(md, current, lang) {
   const sections = md.split(/^## /m).slice(1).map((s) => {
     const [head, ...rest] = s.split('\n');
-    const m = head.match(/^(\d+\.\d+\.\d+-alpha\.[\d.]+)\s+—\s+(\d{4}-\d{2}-\d{2})\s*$/);
+    const m = head.match(/^(\d+\.\d+\.\d+-(?:alpha|beta|rc)\.[\d.]+)\s+—\s+(\d{4}-\d{2}-\d{2})\s*$/);
     return m && { version: m[1], date: m[2], body: rest.join('\n') };
   }).filter((r) => r && r.version !== current);
   if (sections.length === 0) throw new Error('release history: no earlier release found in CHANGELOG.md');
   const items = sections.map(({ version, date, body }) => {
     const intro = body.split(/\n(?=- |### )/)[0].trim();
-    const summary = plain(sentences(intro.replace(/^The \w+ alpha\.\s*/, ''), 2));
+    const summary = plain(sentences(intro.replace(/^The \w+ (?:alpha|beta|release candidate)\.\s*/, ''), 2));
     const hl = (body.match(/### Highlights\n([\s\S]*?)(?=\n### |$)/) || [, body.split(/\n### /)[0]])[1];
     const bullets = hl.split('\n').filter((l) => l.startsWith('- '));
     const titles = bullets.map((l) => {
