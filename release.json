@@ -82,42 +82,42 @@
     }
   ],
   "whatsNew": {
-    "version": "0.1.0-beta.2",
+    "version": "0.1.0-beta.3",
     "en": {
-      "summary": "The second beta: lowering Clarity softens like Camera Raw, raised Shadows keeps more depth, noise reduction leaves far fewer lone bright pixels, and Develop gets a Dynamic range section and sliders you can arrange.",
+      "summary": "Browse large albums sooner, keep your favourite thumbnail size and see fewer stray specks in noisy X-Trans photos.",
       "items": [
         {
-          "title": "Clarity and Shadows closer to Camera Raw.",
-          "text": "Lowering Clarity now softens the photo and lets bright areas glow gently instead of barely changing it. Raised Shadows lifts deep shadows more like Camera Raw, keeps more depth in hair and faces, and leaves a much weaker dark band along dark edges. Texture works at the same scale at every image size."
+          "title": "A faster Library.",
+          "text": "Large albums open faster. The first saved thumbnails appear while the rest of the grid loads. Rawtonic remembers their size when you reopen the app."
         },
         {
-          "title": "Calmer noise reduction.",
-          "text": "With luminance noise reduction on, single bright pixels that stood out of calm areas of high-ISO photos are pulled back into their surroundings, and more strongly when you raise its Contrast."
+          "title": "Quicker adjustments.",
+          "text": "Refine Edge takes less time on masks. Raising Shadows, removing haze and adding Glow also take less work to preview."
         },
         {
-          "title": "Develop your way.",
-          "text": "Highlights, Shadows, Whites and Blacks have their own Dynamic range section, and Arrange sliders lets you reorder sections and sliders. More compact cameras get their lens corrected by default, and Sony raws in the M and S sizes open with the camera's white balance."
+          "title": "Fewer specks at high ISO.",
+          "text": "Noisy X-Trans photos show fewer isolated light and dark dots. If you photograph the night sky, check the faintest stars. Very fine points can look dimmer."
         }
       ],
-      "note": "To update, click Install update in the update notice or replace the app as usual. Edits saved with an earlier version may look slightly different, above all with Clarity below 0 or luminance noise reduction."
+      "note": "Choose Install update in the update notice or replace the app as usual. Older edits can look slightly different, especially in fine detail or with Dehaze or Glow."
     },
     "de": {
-      "summary": "Die zweite Beta: weniger Klarheit macht weich wie in Camera Raw, angehobene Tiefen behalten mehr Tiefe, die Rauschreduzierung lässt viel weniger einzelne helle Pixel stehen, und Entwickeln bekommt einen Bereich Dynamikumfang und Regler, die du anordnen kannst.",
+      "summary": "Große Alben öffnen sich schneller, das Raster merkt sich die Miniaturgröße und auf verrauschten X-Trans-Fotos fallen weniger einzelne Punkte auf.",
       "items": [
         {
-          "title": "Klarheit und Tiefen näher an Camera Raw.",
-          "text": "Weniger Klarheit macht das Foto jetzt weich und lässt helle Stellen sanft leuchten, statt es kaum zu verändern. Angehobene Tiefen hellen tiefe Schatten eher wie Camera Raw auf, behalten mehr Tiefe in Haaren und Gesichtern und lassen an dunklen Kanten einen viel schwächeren dunklen Saum. Textur wirkt bei jeder Bildgröße im gleichen Maßstab."
+          "title": "Schneller durch die Bibliothek.",
+          "text": "Du siehst die ersten gespeicherten Miniaturen, während das Raster noch lädt. Auch nach einem Neustart behält es deine Miniaturgröße."
         },
         {
-          "title": "Ruhigere Rauschreduzierung.",
-          "text": "Mit Luminanz-Rauschreduzierung werden einzelne helle Pixel, die aus ruhigen Flächen von Fotos mit hoher ISO herausstachen, in ihre Umgebung zurückgeholt, und stärker, wenn du ihren Kontrast anhebst."
+          "title": "Weniger warten beim Bearbeiten.",
+          "text": "„Kante verfeinern“ braucht bei Masken weniger Zeit. Auch die Vorschau für angehobene Tiefen, „Dunst entfernen“ und „Glühen“ braucht weniger Rechenzeit."
         },
         {
-          "title": "Entwickeln, wie du willst.",
-          "text": "Lichter, Tiefen, Weiß und Schwarz haben einen eigenen Bereich Dynamikumfang, und mit Regler anordnen sortierst du Bereiche und Regler um. Mehr Kompaktkameras bekommen ihre Objektivkorrektur von selbst, und Sony-RAWs in den Größen M und S öffnen mit dem Weißabgleich der Kamera."
+          "title": "Weniger Punkte bei hoher ISO.",
+          "text": "Auf verrauschten X-Trans-Fotos fallen weniger einzelne helle und dunkle Punkte auf. Prüfe bei Aufnahmen des Nachthimmels die feinsten Sterne. Sie können dunkler wirken."
         }
       ],
-      "note": "Zum Aktualisieren klickst du im Update-Hinweis auf „Update installieren“ oder ersetzt die App wie gewohnt. Bearbeitungen aus einer früheren Version können leicht anders aussehen, vor allem mit Klarheit unter 0 oder Luminanz-Rauschreduzierung."
+      "note": "Wähle im Update-Hinweis „Update installieren“ oder ersetze die App wie gewohnt. Ältere Bearbeitungen können leicht anders aussehen, besonders bei feinen Details, „Dunst entfernen“ oder „Glühen“."
     }
   }
 }
