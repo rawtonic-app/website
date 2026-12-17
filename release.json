@@ -82,42 +82,42 @@
     }
   ],
   "whatsNew": {
-    "version": "0.1.0-beta.3",
+    "version": "0.1.0-beta.4",
     "en": {
-      "summary": "Browse large albums sooner, keep your favourite thumbnail size and see fewer stray specks in noisy X-Trans photos.",
+      "summary": "Bring out detail in bright lights and check focus at 100%.",
       "items": [
         {
-          "title": "A faster Library.",
-          "text": "Large albums open faster. The first saved thumbnails appear while the rest of the grid loads. Rawtonic remembers their size when you reopen the app."
+          "title": "Keep faces bright.",
+          "text": "After you brighten a dark RAW photo, lower Highlights to bring back detail in lamps while keeping more light on faces."
         },
         {
-          "title": "Quicker adjustments.",
-          "text": "Refine Edge takes less time on masks. Raising Shadows, removing haze and adding Glow also take less work to preview."
+          "title": "Fine-tune the shadows.",
+          "text": "After raising Exposure, you can soften Contrast or lift Blacks with less change to the rest of the picture. Lower Shadows to deepen dark areas."
         },
         {
-          "title": "Fewer specks at high ISO.",
-          "text": "Noisy X-Trans photos show fewer isolated light and dark dots. If you photograph the night sky, check the faintest stars. Very fine points can look dimmer."
+          "title": "Check focus.",
+          "text": "Zooming keeps your chosen spot in place. At 100% on a high-resolution screen, release the slider to see fine detail."
         }
       ],
-      "note": "Choose Install update in the update notice or replace the app as usual. Older edits can look slightly different, especially in fine detail or with Dehaze or Glow."
+      "note": "Choose Install update in the update notice or replace the app as usual. Older edits may look slightly different."
     },
     "de": {
-      "summary": "Große Alben öffnen sich schneller, das Raster merkt sich die Miniaturgröße und auf verrauschten X-Trans-Fotos fallen weniger einzelne Punkte auf.",
+      "summary": "Hol mehr Zeichnung aus hellen Stellen und prüfe die Schärfe bei 100 %.",
       "items": [
         {
-          "title": "Schneller durch die Bibliothek.",
-          "text": "Du siehst die ersten gespeicherten Miniaturen, während das Raster noch lädt. Auch nach einem Neustart behält es deine Miniaturgröße."
+          "title": "Gesichter bleiben heller.",
+          "text": "Wenn du ein dunkles RAW aufhellst und dann die Lichter senkst, siehst du mehr Zeichnung in Lampen. Gesichter behalten dabei mehr Helligkeit."
         },
         {
-          "title": "Weniger warten beim Bearbeiten.",
-          "text": "„Kante verfeinern“ braucht bei Masken weniger Zeit. Auch die Vorschau für angehobene Tiefen, „Dunst entfernen“ und „Glühen“ braucht weniger Rechenzeit."
+          "title": "Schatten gezielt anpassen.",
+          "text": "Nach dem Aufhellen kannst du den Kontrast senken oder Schwarz anheben, ohne dass der Rest des Fotos so stark aufhellt. Senke die Tiefen für dunklere Schatten."
         },
         {
-          "title": "Weniger Punkte bei hoher ISO.",
-          "text": "Auf verrauschten X-Trans-Fotos fallen weniger einzelne helle und dunkle Punkte auf. Prüfe bei Aufnahmen des Nachthimmels die feinsten Sterne. Sie können dunkler wirken."
+          "title": "Schärfe prüfen.",
+          "text": "Beim Zoomen bleibt dein Motiv an Ort und Stelle. Auf hochauflösenden Bildschirmen siehst du bei 100 % feine Details, sobald du den Regler loslässt und die Vorschau fertig ist."
         }
       ],
-      "note": "Wähle im Update-Hinweis „Update installieren“ oder ersetze die App wie gewohnt. Ältere Bearbeitungen können leicht anders aussehen, besonders bei feinen Details, „Dunst entfernen“ oder „Glühen“."
+      "note": "Wähle im Update-Hinweis „Update installieren“ oder ersetze die App wie gewohnt. Ältere Bearbeitungen können leicht anders aussehen."
     }
   }
 }
