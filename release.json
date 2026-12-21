@@ -82,42 +82,42 @@
     }
   ],
   "whatsNew": {
-    "version": "0.1.0-beta.4",
+    "version": "0.1.0-beta.5",
     "en": {
-      "summary": "Bring out detail in bright lights and check focus at 100%.",
+      "summary": "Bring out detail in shadows and set a clean white point on new RAW edits.",
       "items": [
         {
-          "title": "Keep faces bright.",
-          "text": "After you brighten a dark RAW photo, lower Highlights to bring back detail in lamps while keeping more light on faces."
+          "title": "Open up shadows.",
+          "text": "Raise Shadows to reveal detail in a backlit face. Midtones stay closer to their original brightness."
         },
         {
-          "title": "Fine-tune the shadows.",
-          "text": "After raising Exposure, you can soften Contrast or lift Blacks with less change to the rest of the picture. Lower Shadows to deepen dark areas."
+          "title": "Bring back texture.",
+          "text": "Lower Highlights to see more texture in bright clouds. If the sky looks hazy, ease the slider back."
         },
         {
-          "title": "Check focus.",
-          "text": "Zooming keeps your chosen spot in place. At 100% on a high-resolution screen, release the slider to see fine detail."
+          "title": "Set white and black.",
+          "text": "Whites and Blacks adapt to each photo. Raise Whites to turn a pale studio background white."
         }
       ],
-      "note": "Choose Install update in the update notice or replace the app as usual. Older edits may look slightly different."
+      "note": "Choose Install update in the update notice or replace the app as usual. Edits saved in beta.4 keep their look, though individual pixels may differ slightly on Macs running macOS 15 or later."
     },
     "de": {
-      "summary": "Hol mehr Zeichnung aus hellen Stellen und prüfe die Schärfe bei 100 %.",
+      "summary": "Hol bei neuen RAW-Bearbeitungen mehr Zeichnung aus den Schatten und setze den Weißpunkt gezielt.",
       "items": [
         {
-          "title": "Gesichter bleiben heller.",
-          "text": "Wenn du ein dunkles RAW aufhellst und dann die Lichter senkst, siehst du mehr Zeichnung in Lampen. Gesichter behalten dabei mehr Helligkeit."
+          "title": "Schatten aufhellen.",
+          "text": "Hebe die Tiefen an, um in einem Gesicht im Gegenlicht mehr zu erkennen. Die Mitteltöne hellen dabei weniger auf."
         },
         {
-          "title": "Schatten gezielt anpassen.",
-          "text": "Nach dem Aufhellen kannst du den Kontrast senken oder Schwarz anheben, ohne dass der Rest des Fotos so stark aufhellt. Senke die Tiefen für dunklere Schatten."
+          "title": "Struktur zurückholen.",
+          "text": "Senke die Lichter, um mehr Struktur in hellen Wolken zu sehen. Wirkt der Himmel milchig, nimm den Regler etwas zurück."
         },
         {
-          "title": "Schärfe prüfen.",
-          "text": "Beim Zoomen bleibt dein Motiv an Ort und Stelle. Auf hochauflösenden Bildschirmen siehst du bei 100 % feine Details, sobald du den Regler loslässt und die Vorschau fertig ist."
+          "title": "Weiß und Schwarz setzen.",
+          "text": "Weiß und Schwarz passen sich an jedes Foto an. Hebe Weiß an, bis ein heller Studiohintergrund weiß wird."
         }
       ],
-      "note": "Wähle im Update-Hinweis „Update installieren“ oder ersetze die App wie gewohnt. Ältere Bearbeitungen können leicht anders aussehen."
+      "note": "Wähle im Update-Hinweis „Update installieren“ oder ersetze die App wie gewohnt. Bearbeitungen aus beta.4 behalten ihren Look, auch wenn auf Macs ab macOS 15 einzelne Bildpunkte leicht abweichen können."
     }
   }
 }
