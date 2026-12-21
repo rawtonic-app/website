@@ -1,64 +1,64 @@
 {
   "_comment": "The one place for release facts. scripts/release.sh (app repository, stage site) writes version, date, tag and the files from the release's assets; whatsNew (the home page's 'New in' block, en and de) is written with the release's CHANGELOG section. Then `node scripts/build.mjs --strict`. TBD values, a whatsNew of another version and stale version text are refused by --strict and therefore by scripts/deploy.sh.",
-  "version": "0.1.0-beta.4",
-  "date": "2026-12-17",
-  "dateText": "17 December 2026",
-  "tag": "v0.1.0-beta.4",
+  "version": "0.1.0-beta.5",
+  "date": "2026-12-21",
+  "dateText": "21 December 2026",
+  "tag": "v0.1.0-beta.5",
   "mac": {
-    "file": "Rawtonic_0.1.0-beta.4_aarch64.dmg",
+    "file": "Rawtonic_0.1.0-beta.5_aarch64.dmg",
     "size": "44 MiB",
-    "sha256": "2f7d4332211e96fc6b7665cbf1c6937c4d6ba4a8b027d1e855ce479c38babf18"
+    "sha256": "15a8434a03d8e2f1135f3d9bd6743986d384f7bc39244682e15807512820c3fa"
   },
   "macIntel": {
-    "file": "Rawtonic_0.1.0-beta.4_x86_64.dmg",
+    "file": "Rawtonic_0.1.0-beta.5_x86_64.dmg",
     "size": "51 MiB",
-    "sha256": "b91ef4e045ddb15c4dea0903e2ceda7e12eb6b3090b2ecbead0f1b76731bc030"
+    "sha256": "e4d0833de7d7073f7665b9946b6c974c7b8677379e7c121f6230a7d9d3edeeb8"
   },
   "linux": {
-    "file": "Rawtonic_0.1.0-beta.4_amd64.AppImage",
+    "file": "Rawtonic_0.1.0-beta.5_amd64.AppImage",
     "size": "136 MiB",
-    "sha256": "959064585a951b29da75b92f58e15e75d312a8282fb4bf7217a2457ed69941a4"
+    "sha256": "e7636b95ba94579b7c548606cce1f74490b6115780c743789e4d814e1b493a72"
   },
   "windows": {
-    "file": "Rawtonic_0.1.0-beta.4_x64.msi",
+    "file": "Rawtonic_0.1.0-beta.5_x64.msi",
     "size": "59 MiB",
-    "sha256": "0e0d88166df32e977751042f7c72331e10f8d77a74a8cf75c490c06c6a850b50"
+    "sha256": "1780d93df179a8b81bb26485a5c94b907e69a2d577f477bb35b547cbe7521cf6"
   },
   "otherAssets": [
     {
-      "file": "Rawtonic_0.1.0-beta.4_aarch64.app.tar.gz",
+      "file": "Rawtonic_0.1.0-beta.5_aarch64.app.tar.gz",
       "size": "44 MiB",
-      "sha256": "39a2879c935285682e6ce8db0ece3419b00112fc1813b08d4d98a04183a9356a"
+      "sha256": "0e38cb53eb09ea3b0b1f4fa084d0ef6114320fc9c53ec57eb8975175e901ede8"
     },
     {
-      "file": "Rawtonic_0.1.0-beta.4_amd64.AppImage.zsync",
+      "file": "Rawtonic_0.1.0-beta.5_amd64.AppImage.zsync",
       "size": "0 MiB",
-      "sha256": "d6cb4ffd712727e34fa6a02297ebac8641fce3bd8f868864c58a35e5d4343a36"
+      "sha256": "000a88f62ce57bc89b4fe844384e26f7e934c1db59a2ab1bf9bce226ed15d2cd"
     },
     {
-      "file": "Rawtonic_0.1.0-beta.4_x64-portable.zip",
-      "size": "60 MiB",
-      "sha256": "bfa2c03e5b36b198d18ffb87f22a9386703ba67f0a573d8a7357448122b11e0c"
+      "file": "Rawtonic_0.1.0-beta.5_x64-portable.zip",
+      "size": "61 MiB",
+      "sha256": "5a6e6f4579b0c2f145719cbca53f83be8fe77f5aaf7acb107a1bd29fec217ac1"
     },
     {
-      "file": "Rawtonic_0.1.0-beta.4_x64-setup.exe",
+      "file": "Rawtonic_0.1.0-beta.5_x64-setup.exe",
       "size": "41 MiB",
-      "sha256": "c882b1d848050257bacc4ed5d66e678271125bb9694bdd0874f32e3581188380"
+      "sha256": "cf134f2f95c1f895e6ebed17376f085c1bf9a44e5a05ed1550fcda190930142a"
     },
     {
-      "file": "Rawtonic_0.1.0-beta.4_x86_64.app.tar.gz",
+      "file": "Rawtonic_0.1.0-beta.5_x86_64.app.tar.gz",
       "size": "51 MiB",
-      "sha256": "9acebc85c3961696083ce989c371b4f7a60e46063d64a4e0397a7682c8e1e34a"
+      "sha256": "616ac446c2faddbbfd01087e7aeff4356d7aecb2a21981c7efac72946f7c2c69"
     },
     {
       "file": "SHA256SUMS-windows.txt",
       "size": "0 MiB",
-      "sha256": "52b28d565cbb9a6f7b19d70c9968f4d9c66a85335535991d1373640d0e2e441e"
+      "sha256": "30fcf966c4f50690eeae8a88a1195f2f3007eca413c581091b3515fb1975312a"
     },
     {
       "file": "latest.json",
       "size": "0 MiB",
-      "sha256": "73539bd16d51f9591a8b3d93e6e4519972753486b2413ddf5b4de9c2daffca61"
+      "sha256": "658d7204e75603a3b4f13803d10e85d78db49c5b789bf59de5aba58e27c8d747"
     },
     {
       "file": "libgphoto2-2.5.34.tar.bz2",
@@ -78,46 +78,46 @@
     {
       "file": "SHA256SUMS.txt",
       "size": "0 MiB",
-      "sha256": "cd26cfc2aace9c1520e4704d1dcc8598cac4627f1abaa6ce0e5e1d10d03d6d04"
+      "sha256": "db50589c69945b510b338fd647a56760659b9a088e6b8dea027ab89afec36a1e"
     }
   ],
   "whatsNew": {
-    "version": "0.1.0-beta.4",
+    "version": "0.1.0-beta.5",
     "en": {
-      "summary": "Bring out detail in bright lights and check focus at 100%.",
+      "summary": "Bring out detail in shadows and set a clean white point on new RAW edits.",
       "items": [
         {
-          "title": "Keep faces bright.",
-          "text": "After you brighten a dark RAW photo, lower Highlights to bring back detail in lamps while keeping more light on faces."
+          "title": "Open up shadows.",
+          "text": "Raise Shadows to reveal detail in a backlit face. Midtones stay closer to their original brightness."
         },
         {
-          "title": "Fine-tune the shadows.",
-          "text": "After raising Exposure, you can soften Contrast or lift Blacks with less change to the rest of the picture. Lower Shadows to deepen dark areas."
+          "title": "Bring back texture.",
+          "text": "Lower Highlights to see more texture in bright clouds. If the sky looks hazy, ease the slider back."
         },
         {
-          "title": "Check focus.",
-          "text": "Zooming keeps your chosen spot in place. At 100% on a high-resolution screen, release the slider to see fine detail."
+          "title": "Set white and black.",
+          "text": "Whites and Blacks adapt to each photo. Raise Whites to turn a pale studio background white."
         }
       ],
-      "note": "Choose Install update in the update notice or replace the app as usual. Older edits may look slightly different."
+      "note": "Choose Install update in the update notice or replace the app as usual. Older edits keep their look, though individual pixels may differ slightly on Macs running macOS 15 or later."
     },
     "de": {
-      "summary": "Hol mehr Zeichnung aus hellen Stellen und prüfe die Schärfe bei 100 %.",
+      "summary": "Hol bei neuen RAW-Bearbeitungen mehr Zeichnung aus den Schatten und setze den Weißpunkt gezielt.",
       "items": [
         {
-          "title": "Gesichter bleiben heller.",
-          "text": "Wenn du ein dunkles RAW aufhellst und dann die Lichter senkst, siehst du mehr Zeichnung in Lampen. Gesichter behalten dabei mehr Helligkeit."
+          "title": "Schatten aufhellen.",
+          "text": "Hebe die Tiefen an, um in einem Gesicht im Gegenlicht mehr zu erkennen. Die Mitteltöne hellen dabei weniger auf."
         },
         {
-          "title": "Schatten gezielt anpassen.",
-          "text": "Nach dem Aufhellen kannst du den Kontrast senken oder Schwarz anheben, ohne dass der Rest des Fotos so stark aufhellt. Senke die Tiefen für dunklere Schatten."
+          "title": "Struktur zurückholen.",
+          "text": "Senke die Lichter, um mehr Struktur in hellen Wolken zu sehen. Wirkt der Himmel milchig, nimm den Regler etwas zurück."
         },
         {
-          "title": "Schärfe prüfen.",
-          "text": "Beim Zoomen bleibt dein Motiv an Ort und Stelle. Auf hochauflösenden Bildschirmen siehst du bei 100 % feine Details, sobald du den Regler loslässt und die Vorschau fertig ist."
+          "title": "Weiß und Schwarz setzen.",
+          "text": "Weiß und Schwarz passen sich an jedes Foto an. Hebe Weiß an, bis ein heller Studiohintergrund weiß wird."
         }
       ],
-      "note": "Wähle im Update-Hinweis „Update installieren“ oder ersetze die App wie gewohnt. Ältere Bearbeitungen können leicht anders aussehen."
+      "note": "Wähle im Update-Hinweis „Update installieren“ oder ersetze die App wie gewohnt. Ältere Bearbeitungen behalten ihren Look, auch wenn auf Macs ab macOS 15 einzelne Bildpunkte leicht abweichen können."
     }
   }
 }
