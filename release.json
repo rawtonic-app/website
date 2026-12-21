@@ -7,58 +7,58 @@
   "mac": {
     "file": "Rawtonic_0.1.0-beta.5_aarch64.dmg",
     "size": "44 MiB",
-    "sha256": "e306fa76bfd32d0f40d8e006558b229eba2bd54e188febad403800e509a2ed91"
+    "sha256": "15a8434a03d8e2f1135f3d9bd6743986d384f7bc39244682e15807512820c3fa"
   },
   "macIntel": {
     "file": "Rawtonic_0.1.0-beta.5_x86_64.dmg",
     "size": "51 MiB",
-    "sha256": "295e69e3ff0c27dff657c4e65b6f70f59cbfd6dc2fb2d90a09ffdb77b293578a"
+    "sha256": "e4d0833de7d7073f7665b9946b6c974c7b8677379e7c121f6230a7d9d3edeeb8"
   },
   "linux": {
     "file": "Rawtonic_0.1.0-beta.5_amd64.AppImage",
     "size": "136 MiB",
-    "sha256": "e9943ba7215a2568ecdf4ba36ac384fb16391ee897cd87073f1d4ef9278d98ac"
+    "sha256": "e7636b95ba94579b7c548606cce1f74490b6115780c743789e4d814e1b493a72"
   },
   "windows": {
     "file": "Rawtonic_0.1.0-beta.5_x64.msi",
     "size": "59 MiB",
-    "sha256": "7a7d0089924535e6ed8306f21877c4360dac96c71e395bc169b5da50aa5c345d"
+    "sha256": "1780d93df179a8b81bb26485a5c94b907e69a2d577f477bb35b547cbe7521cf6"
   },
   "otherAssets": [
     {
       "file": "Rawtonic_0.1.0-beta.5_aarch64.app.tar.gz",
       "size": "44 MiB",
-      "sha256": "8138a1061f130948036126a7aee98c33f9d3c5df1f834d2292748abc0d734ce9"
+      "sha256": "0e38cb53eb09ea3b0b1f4fa084d0ef6114320fc9c53ec57eb8975175e901ede8"
     },
     {
       "file": "Rawtonic_0.1.0-beta.5_amd64.AppImage.zsync",
       "size": "0 MiB",
-      "sha256": "2316aa3f4ad77eb6f28473e2da9d30109d9c81c7459d0aa8e35e313d4343b1d0"
+      "sha256": "000a88f62ce57bc89b4fe844384e26f7e934c1db59a2ab1bf9bce226ed15d2cd"
     },
     {
       "file": "Rawtonic_0.1.0-beta.5_x64-portable.zip",
       "size": "61 MiB",
-      "sha256": "9bb0c02607b01d6a2e0ea7db49bea7cd8f5ebb68414aa6d14043591c90a60bda"
+      "sha256": "5a6e6f4579b0c2f145719cbca53f83be8fe77f5aaf7acb107a1bd29fec217ac1"
     },
     {
       "file": "Rawtonic_0.1.0-beta.5_x64-setup.exe",
       "size": "41 MiB",
-      "sha256": "bfb910cb86ef6817691197e66a827143edd80ef8c95d202689febe93dfcc40f2"
+      "sha256": "cf134f2f95c1f895e6ebed17376f085c1bf9a44e5a05ed1550fcda190930142a"
     },
     {
       "file": "Rawtonic_0.1.0-beta.5_x86_64.app.tar.gz",
       "size": "51 MiB",
-      "sha256": "c75d033040c70d4577d97af338d9283f36c1885bc433eb3875cb94ecca550b5d"
+      "sha256": "616ac446c2faddbbfd01087e7aeff4356d7aecb2a21981c7efac72946f7c2c69"
     },
     {
       "file": "SHA256SUMS-windows.txt",
       "size": "0 MiB",
-      "sha256": "4220dae7e77bbe47ba1169308271d41ddf0c77b0c4e71f3962a015fdaa0827cf"
+      "sha256": "30fcf966c4f50690eeae8a88a1195f2f3007eca413c581091b3515fb1975312a"
     },
     {
       "file": "latest.json",
       "size": "0 MiB",
-      "sha256": "956d6a39a6b65cf306f8fe155eed1f8d534e321378710cfd4850307d8c9500c0"
+      "sha256": "658d7204e75603a3b4f13803d10e85d78db49c5b789bf59de5aba58e27c8d747"
     },
     {
       "file": "libgphoto2-2.5.34.tar.bz2",
@@ -78,7 +78,7 @@
     {
       "file": "SHA256SUMS.txt",
       "size": "0 MiB",
-      "sha256": "a3005810a0346dcd38c11fc3bbce6e8c70f9258fe32f1061f40cb3970960b65f"
+      "sha256": "db50589c69945b510b338fd647a56760659b9a088e6b8dea027ab89afec36a1e"
     }
   ],
   "whatsNew": {
