@@ -82,42 +82,42 @@
     }
   ],
   "whatsNew": {
-    "version": "0.1.0-beta.5",
+    "version": "0.1.0-beta.6",
     "en": {
-      "summary": "Bring out detail in shadows and set a clean white point on new RAW edits.",
+      "summary": "Shadows work again on Windows PCs with AMD graphics, and sliders respond faster.",
       "items": [
         {
-          "title": "Open up shadows.",
-          "text": "Raise Shadows to reveal detail in a backlit face. Midtones stay closer to their original brightness."
+          "title": "Shadows on AMD.",
+          "text": "Raising Shadows shows and exports your photo again on Windows PCs with AMD graphics."
         },
         {
-          "title": "Bring back texture.",
-          "text": "Lower Highlights to see more texture in bright clouds. If the sky looks hazy, ease the slider back."
+          "title": "Quicker sliders.",
+          "text": "In a large window the photo follows your sliders more closely. The next slider and the next photo respond sooner too. Measured on a Mac."
         },
         {
-          "title": "Set white and black.",
-          "text": "Whites and Blacks adapt to each photo. Raise Whites to turn a pale studio background white."
+          "title": "Thumbnails that stay.",
+          "text": "Thumbnails are kept with your session. They survive a cleaned-up cache and move along to another computer."
         }
       ],
-      "note": "Choose Install update in the update notice or replace the app as usual. Older edits keep their look, though individual pixels may differ slightly on Macs running macOS 15 or later."
+      "note": "Choose Install update in the update notice or replace the app as usual. Some Sony RAW files in the M and S sizes lose a slight colour cast and can look a little different. Your other edits keep their look."
     },
     "de": {
-      "summary": "Hol bei neuen RAW-Bearbeitungen mehr Zeichnung aus den Schatten und setze den Weißpunkt gezielt.",
+      "summary": "Tiefen funktionieren auf Windows-PCs mit AMD-Grafik wieder, und die Regler reagieren schneller.",
       "items": [
         {
-          "title": "Schatten aufhellen.",
-          "text": "Hebe die Tiefen an, um in einem Gesicht im Gegenlicht mehr zu erkennen. Die Mitteltöne hellen dabei weniger auf."
+          "title": "Tiefen auf AMD.",
+          "text": "Auf Windows-PCs mit AMD-Grafik zeigt und exportiert Rawtonic dein Foto wieder, wenn du die Tiefen anhebst."
         },
         {
-          "title": "Struktur zurückholen.",
-          "text": "Senke die Lichter, um mehr Struktur in hellen Wolken zu sehen. Wirkt der Himmel milchig, nimm den Regler etwas zurück."
+          "title": "Schnellere Regler.",
+          "text": "In einem großen Fenster folgt das Foto deinen Reglern direkter. Auch der nächste Regler und das nächste Foto reagieren früher. Gemessen auf einem Mac."
         },
         {
-          "title": "Weiß und Schwarz setzen.",
-          "text": "Weiß und Schwarz passen sich an jedes Foto an. Hebe Weiß an, bis ein heller Studiohintergrund weiß wird."
+          "title": "Miniaturen, die bleiben.",
+          "text": "Miniaturen liegen jetzt bei deiner Session. Sie überstehen einen geleerten Cache und ziehen mit auf einen anderen Computer um."
         }
       ],
-      "note": "Wähle im Update-Hinweis „Update installieren“ oder ersetze die App wie gewohnt. Ältere Bearbeitungen behalten ihren Look, auch wenn auf Macs ab macOS 15 einzelne Bildpunkte leicht abweichen können."
+      "note": "Wähle im Update-Hinweis „Update installieren“ oder ersetze die App wie gewohnt. Einige Sony-RAWs in den Größen M und S verlieren einen leichten Farbstich und können etwas anders aussehen. Deine übrigen Bearbeitungen behalten ihren Look."
     }
   }
 }
