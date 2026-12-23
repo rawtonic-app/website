@@ -1,64 +1,34 @@
 {
   "_comment": "The one place for release facts. scripts/release.sh (app repository, stage site) writes version, date, tag and the files from the release's assets; whatsNew (the home page's 'New in' block, en and de) is written with the release's CHANGELOG section. Then `node scripts/build.mjs --strict`. TBD values, a whatsNew of another version and stale version text are refused by --strict and therefore by scripts/deploy.sh.",
-  "version": "0.1.0-beta.5",
-  "date": "2026-12-21",
-  "dateText": "21 December 2026",
-  "tag": "v0.1.0-beta.5",
+  "version": "0.1.0-beta.6",
+  "date": "2026-12-23",
+  "dateText": "23 December 2026",
+  "tag": "v0.1.0-beta.6",
   "mac": {
-    "file": "Rawtonic_0.1.0-beta.5_aarch64.dmg",
+    "file": "Rawtonic_0.1.0-beta.6_aarch64.dmg",
     "size": "44 MiB",
-    "sha256": "15a8434a03d8e2f1135f3d9bd6743986d384f7bc39244682e15807512820c3fa"
+    "sha256": "239fd55fbf29799e0416a68b9081e8a40b6d51aa05bc9c6690608a658a9522d7"
   },
   "macIntel": {
-    "file": "Rawtonic_0.1.0-beta.5_x86_64.dmg",
+    "file": "Rawtonic_0.1.0-beta.6_x86_64.dmg",
     "size": "51 MiB",
-    "sha256": "e4d0833de7d7073f7665b9946b6c974c7b8677379e7c121f6230a7d9d3edeeb8"
+    "sha256": "db0fc9f5f8fdcb762f417a5f37709cb63c5225a2df9665daa338f0cf448943f8"
   },
   "linux": {
-    "file": "Rawtonic_0.1.0-beta.5_amd64.AppImage",
+    "file": "Rawtonic_0.1.0-beta.6_amd64.AppImage",
     "size": "136 MiB",
-    "sha256": "e7636b95ba94579b7c548606cce1f74490b6115780c743789e4d814e1b493a72"
+    "sha256": "77ffb7d419eadaa8960b4db2bb434c50ad62c541a0a33c90bd0c87cdde06aa6c"
   },
   "windows": {
-    "file": "Rawtonic_0.1.0-beta.5_x64.msi",
+    "file": "Rawtonic_0.1.0-beta.6_x64.msi",
     "size": "59 MiB",
-    "sha256": "1780d93df179a8b81bb26485a5c94b907e69a2d577f477bb35b547cbe7521cf6"
+    "sha256": "15c9020df7a7472295e89bb20b649f201003e960adc08135d8373b10d66e97c8"
   },
   "otherAssets": [
     {
-      "file": "Rawtonic_0.1.0-beta.5_aarch64.app.tar.gz",
-      "size": "44 MiB",
-      "sha256": "0e38cb53eb09ea3b0b1f4fa084d0ef6114320fc9c53ec57eb8975175e901ede8"
-    },
-    {
-      "file": "Rawtonic_0.1.0-beta.5_amd64.AppImage.zsync",
-      "size": "0 MiB",
-      "sha256": "000a88f62ce57bc89b4fe844384e26f7e934c1db59a2ab1bf9bce226ed15d2cd"
-    },
-    {
-      "file": "Rawtonic_0.1.0-beta.5_x64-portable.zip",
-      "size": "61 MiB",
-      "sha256": "5a6e6f4579b0c2f145719cbca53f83be8fe77f5aaf7acb107a1bd29fec217ac1"
-    },
-    {
-      "file": "Rawtonic_0.1.0-beta.5_x64-setup.exe",
-      "size": "41 MiB",
-      "sha256": "cf134f2f95c1f895e6ebed17376f085c1bf9a44e5a05ed1550fcda190930142a"
-    },
-    {
-      "file": "Rawtonic_0.1.0-beta.5_x86_64.app.tar.gz",
-      "size": "51 MiB",
-      "sha256": "616ac446c2faddbbfd01087e7aeff4356d7aecb2a21981c7efac72946f7c2c69"
-    },
-    {
-      "file": "SHA256SUMS-windows.txt",
-      "size": "0 MiB",
-      "sha256": "30fcf966c4f50690eeae8a88a1195f2f3007eca413c581091b3515fb1975312a"
-    },
-    {
       "file": "latest.json",
       "size": "0 MiB",
-      "sha256": "658d7204e75603a3b4f13803d10e85d78db49c5b789bf59de5aba58e27c8d747"
+      "sha256": "6cf4a77513df5eeda76f1f67ed2e8f4fce373a71838514df36228fc1508bcc90"
     },
     {
       "file": "libgphoto2-2.5.34.tar.bz2",
@@ -76,48 +46,78 @@
       "sha256": "fea36f34f9156400209595e300840767ab1a385ede1dc7ee893015aea9c6dbaf"
     },
     {
+      "file": "Rawtonic_0.1.0-beta.6_aarch64.app.tar.gz",
+      "size": "44 MiB",
+      "sha256": "f2e64213e3045b3f631a9354c382402fee691f87e4d119fefdd6c3c328b0ccfc"
+    },
+    {
+      "file": "Rawtonic_0.1.0-beta.6_amd64.AppImage.zsync",
+      "size": "0 MiB",
+      "sha256": "2871700ffe5389d5c279e5c220a9e0ad13243d773aa17f61f1c85df53a2f8b57"
+    },
+    {
+      "file": "Rawtonic_0.1.0-beta.6_x64-portable.zip",
+      "size": "61 MiB",
+      "sha256": "e66ca1f08629fc57d45cc618a56786a2267ead2e35cfb49cf8d3ede791a65a9b"
+    },
+    {
+      "file": "Rawtonic_0.1.0-beta.6_x64-setup.exe",
+      "size": "42 MiB",
+      "sha256": "2d0aab4a56e5fec3b0e0e14cef741bff025677bd8ba2bdf73dc0af273bb13e3a"
+    },
+    {
+      "file": "Rawtonic_0.1.0-beta.6_x86_64.app.tar.gz",
+      "size": "51 MiB",
+      "sha256": "72315eb534ee6cf55fb7ca6a693a689f8a27f02a18b8add43b5b0a2c9a3ad17a"
+    },
+    {
+      "file": "SHA256SUMS-windows.txt",
+      "size": "0 MiB",
+      "sha256": "fc6bf3b5f037c9a19a36b7fc5be83023a6d2cdbf0b0253ba439a10e90194a4fb"
+    },
+    {
       "file": "SHA256SUMS.txt",
       "size": "0 MiB",
-      "sha256": "db50589c69945b510b338fd647a56760659b9a088e6b8dea027ab89afec36a1e"
+      "sha256": "55d75fb5d32607a720c156ee0d5745ff06e0e5f91b8ab476bb54e374677298d2"
     }
   ],
   "whatsNew": {
-    "version": "0.1.0-beta.5",
+    "version": "0.1.0-beta.6",
     "en": {
-      "summary": "Bring out detail in shadows and set a clean white point on new RAW edits.",
+      "summary": "Shadows work again on Windows PCs with AMD graphics, and sliders respond faster.",
       "items": [
         {
-          "title": "Open up shadows.",
-          "text": "Raise Shadows to reveal detail in a backlit face. Midtones stay closer to their original brightness."
+          "title": "Shadows on AMD.",
+          "text": "Raising Shadows shows and exports your photo again on Windows PCs with AMD graphics."
         },
         {
-          "title": "Bring back texture.",
-          "text": "Lower Highlights to see more texture in bright clouds. If the sky looks hazy, ease the slider back."
+          "title": "Quicker sliders.",
+          "text": "In a large window the photo follows your sliders more closely. The next slider and the next photo respond sooner too. Measured on a Mac."
         },
         {
-          "title": "Set white and black.",
-          "text": "Whites and Blacks adapt to each photo. Raise Whites to turn a pale studio background white."
+          "title": "Thumbnails that stay.",
+          "text": "Thumbnails are kept with your session. They survive a cleaned-up cache and move along to another computer."
         }
       ],
-      "note": "Choose Install update in the update notice or replace the app as usual. Older edits keep their look, though individual pixels may differ slightly on Macs running macOS 15 or later."
+      "note": "Choose Install update in the update notice or replace the app as usual. Some Sony RAW files in the M and S sizes lose a slight colour cast and can look a little different. Your other edits keep their look."
     },
     "de": {
-      "summary": "Hol bei neuen RAW-Bearbeitungen mehr Zeichnung aus den Schatten und setze den Weißpunkt gezielt.",
+      "summary": "Tiefen funktionieren auf Windows-PCs mit AMD-Grafik wieder, und die Regler reagieren schneller.",
       "items": [
         {
-          "title": "Schatten aufhellen.",
-          "text": "Hebe die Tiefen an, um in einem Gesicht im Gegenlicht mehr zu erkennen. Die Mitteltöne hellen dabei weniger auf."
+          "title": "Tiefen auf AMD.",
+          "text": "Auf Windows-PCs mit AMD-Grafik zeigt und exportiert Rawtonic dein Foto wieder, wenn du die Tiefen anhebst."
         },
         {
-          "title": "Struktur zurückholen.",
-          "text": "Senke die Lichter, um mehr Struktur in hellen Wolken zu sehen. Wirkt der Himmel milchig, nimm den Regler etwas zurück."
+          "title": "Schnellere Regler.",
+          "text": "In einem großen Fenster folgt das Foto deinen Reglern direkter. Auch der nächste Regler und das nächste Foto reagieren früher. Gemessen auf einem Mac."
         },
         {
-          "title": "Weiß und Schwarz setzen.",
-          "text": "Weiß und Schwarz passen sich an jedes Foto an. Hebe Weiß an, bis ein heller Studiohintergrund weiß wird."
+          "title": "Miniaturen, die bleiben.",
+          "text": "Miniaturen liegen jetzt bei deiner Session. Sie überstehen einen geleerten Cache und ziehen mit auf einen anderen Computer um."
         }
       ],
-      "note": "Wähle im Update-Hinweis „Update installieren“ oder ersetze die App wie gewohnt. Ältere Bearbeitungen behalten ihren Look, auch wenn auf Macs ab macOS 15 einzelne Bildpunkte leicht abweichen können."
+      "note": "Wähle im Update-Hinweis „Update installieren“ oder ersetze die App wie gewohnt. Einige Sony-RAWs in den Größen M und S verlieren einen leichten Farbstich und können etwas anders aussehen. Deine übrigen Bearbeitungen behalten ihren Look."
     }
   }
 }
